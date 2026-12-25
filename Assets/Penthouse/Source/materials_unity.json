@@ -1,0 +1,379 @@
+{
+ "materials": [
+  {
+   "name": "PH_Art",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.2,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Bark",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.15,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Blossom",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.25,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Books",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.3,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Brass",
+   "mode": "Opaque",
+   "metallic": 0.9,
+   "smoothness": 0.6,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Ceiling",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.1,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_CeramicBlack",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.82,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_City",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_CoveLight",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.6,
+   "emissionIntensity": 3.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionColor": [
+    1.0,
+    0.81,
+    0.59
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_FloorMarble",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.93,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_LampGlow",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.6,
+   "emissionIntensity": 2.5,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionColor": [
+    1.0,
+    0.886,
+    0.73
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_MetalDark",
+   "mode": "Opaque",
+   "metallic": 0.85,
+   "smoothness": 0.62,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Mullion",
+   "mode": "Opaque",
+   "metallic": 0.6,
+   "smoothness": 0.45,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_PillowDark",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.12,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_PillowLight",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.12,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_Rug",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.05,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_SofaBase",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.3,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_SofaFabric",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.12,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_TableMarble",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.9,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "name": "PH_WallPanel",
+   "mode": "Opaque",
+   "metallic": 0,
+   "smoothness": 0.32,
+   "emissionIntensity": 1.0,
+   "normalScale": 1.0,
+   "color": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "tiling": [
+    1.0,
+    1.0
+   ]
+  }
+ ]
+}

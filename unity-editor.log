@@ -1,0 +1,1277 @@
+Initiating legacy licensing module
+Built from '2018.4/staging' branch; Version is '2018.4.11f1 (7098af2f11ea) revision 7379119'; Using compiler version '191326128'
+OS: 'Windows 10  (10.0.0) 64bit' Language: 'ru' Physical Memory: 23898 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1, IsPro: 0
+[Package Manager] Server::Start -- Port 50830 was selected
+ListPackages failed, output: {
+  "name": "unity-editor",
+  "version": "5.7.0",
+  "problems": [
+    "missing: unity-editor-home@2.2.1, required by unity-editor@5.7.0",
+    "missing: unityeditor-cloud-hub@0.0.15, required by unity-editor@5.7.0",
+    "missing: unityeditor-collab-toolbar@0.7.16, required by unity-editor@5.7.0"
+  ],
+  "dependencies": {
+    "unity-editor-home": {
+      "required": "2.2.1",
+      "missing": true
+    },
+    "unityeditor-cloud-hub": {
+      "required": "0.0.15",
+      "missing": true
+    },
+    "unityeditor-collab-toolbar": {
+      "required": "0.7.16",
+      "missing": true
+    }
+  }
+}
+
+
+ COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Editor\Unity.exe
+-projectPath
+C:\Penthouse
+-logFile
+C:\Penthouse\unity-editor.log
+Build target: OSXUniversal found and added!
+Build target: WindowsStoreApps found and added!
+Build target: Win64 found and added!
+Build target: Win found and added!
+Build target: LinuxUniversal found and added!
+Build target: Linux64 found and added!
+Build target: Linux found and added!
+Build target: iOS found and added!
+Build target: tvOS found and added!
+Build target: PS4 found and added!
+Build target: XboxOne found and added!
+Build target: Android found and added!
+Build target: WebGL found and added!
+Build target: Switch found and added!
+Build target: Lumin found and added!
+Build target: PSM found and added!
+Build target: PSP2 found and added!
+Build target: WiiU found and added!
+Build target: Web found and added!
+Build target: WebStreamed found and added!
+Build target: OSXIntel found and added!
+Build target: OSXIntel64 found and added!
+Build target: BlackBerry found and added!
+Build target: PS3 found and added!
+Build target: N3DS found and added!
+Build target: WP8 found and added!
+Build target: SamsungTV found and added!
+Build target: Tizen found and added!
+[CEF] The source list for Content Security Policy directive 'script-src' contains an invalid source: ''strict-dynamic''. It will be ignored. in https://login.unity.com/en/sign-in#/login
+[CEF] Unrecognized Content-Security-Policy directive 'worker-src'.
+ in https://login.unity.com/en/sign-in#/login
+[CEF] Unrecognized Content-Security-Policy directive 'base-uri'.
+ in https://login.unity.com/en/sign-in#/login
+[CEF] Unrecognized Content-Security-Policy directive 'form-action'.
+ in https://login.unity.com/en/sign-in#/login
+[CEF] Unrecognized Content-Security-Policy directive 'upgrade-insecure-requests'.
+ in https://login.unity.com/en/sign-in#/login
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/007nzel7fu6v-.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/2itwj05bvk3of.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token ) in https://cdn.login.unity.com/_next/static/chunks/turbopack-3g67fr0e8uf4d.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/2c5cxdc8g0dzy.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/2m-xkp5itnvq8.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/28c6npzxhlc5e.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/2x5fk55qebdvc.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/113nscyf_f9hi.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/3uugn1ovsnsna.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/0akvura2877gk.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/21ecu4bw6doz7.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/2nhp5c7gjkr8m.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/26riqou0xu8_o.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/3pm4jqgv00wik.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/32_ktgeic0pz4.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/3eqrav1jfeb2w.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/327nf9qg_yiu2.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/0s4ft02qf-gyo.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/337vjb47-u9hh.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/07mpte5xxec4m.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/22ik63d111eq8.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/26vkn7gb_s4a1.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/2nk6cd13ebdhe.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/22w8yw3_f90d2.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/41ert46z12r2v.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/1o8pyf3qn3p4s.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/29nlkwg8ie-pg.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/2tx3efq2xs5-e.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught ReferenceError: globalThis is not defined in https://login.unity.com/en/sign-in at line 31
+[CEF] Uncaught ReferenceError: Invalid left-hand side in assignment in https://cdn.login.unity.com/_next/static/chunks/3dcuuu_zdz-o2.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+[CEF] Uncaught SyntaxError: Unexpected token > in https://cdn.login.unity.com/_next/static/chunks/1c5f87kpk0-gz.js?dpl=fa9ad3d0befb633e739c3da239d97875f24b5ee4 at line 2
+
+LICENSE SYSTEM [20261223 16:34:47] Starting license activation with account wargameschannel1997@gmail.com
+
+
+LICENSE SYSTEM [20261223 16:34:47] Opening https://license.unity3d.com/update/poll?cmd=9&tx_id=0f94d25ef6df7274991e86ae3417e5bc
+
+
+LICENSE SYSTEM [20261223 16:34:47] Posting <?xml version="1.0" encoding="UTF-8"?><root><SystemInfo><IsoCode>ru</IsoCode><UserName>warga</UserName><OperatingSystem>Windows 10  (10.0.0) 64bit</OperatingSystem><OperatingSystemNumeric>1000</OperatingSystemNumeric><ProcessorType>AMD Ryzen 5 5500U with Radeon Graphics </ProcessorType><ProcessorSpeed>2096</ProcessorSpeed><ProcessorCount>12</ProcessorCount><ProcessorCores>6</ProcessorCores><PhysicalMemoryMB>23898</PhysicalMemoryMB><ComputerName>DESKTOP-4FE6CB5</ComputerName><ComputerModel>Aspire A715-42G (Acer)</ComputerModel><UnityVersion>2018.4.11f1</UnityVersion><SupportedLicenseVersion>6.x</SupportedLicenseVersion></SystemInfo><License id="Terms"><MachineID Value="JQSuZKugJCIF6EbKdGZZMrKv65Y=" /><MachineBindings><Binding Key="1" Value="37635-505-1090088-53332" /><Binding Key="2" Value="8E328_AF_6FB350_00_100B14_84_BE4E9D_63.2" /><Binding Key="4" Value="TkhRQkZFVTAwQTI0NzA2QTA0MzQwMA==" /><Binding Key="5" Value="0a:f9:d6:42:d7:29" /></MachineBindings><UnityVersion Value="2018.4.11f1" /></License></root>
+
+
+LICENSE SYSTEM [20261223 16:34:49] Received https://license.unity3d.com/update/poll?cmd=9&tx_id=0f94d25ef6df7274991e86ae3417e5bc
+
+LICENSE SYSTEM [20261223 16:34:49] Headers:
+    HTTP/1.1 200 OK
+    sc-token-expires-in: 7223
+    Cache-Control: no-cache, no-store, must-revalidate
+    Pragma: no-cache
+    Expires: 0
+    Vary: Accept-Encoding
+    sc-request-id: 7f5bb223-5e4d-492a-b581-ce7060036f2b
+    Content-Type: text/plain
+    Content-Length: 147
+    
+
+
+LICENSE SYSTEM [20261223 16:36:47] Opening https://activation.unity3d.com/license.fcgi?CMD=9&TX=0f94d25ef6df7274991e86ae3417e5bc&RX=GEN-2cd21e8c-f5ac-4bc6-a2a2-35d1a9eba2f3
+
+
+LICENSE SYSTEM [20261223 16:36:47] Posting <?xml version="1.0" encoding="UTF-8"?><root><SystemInfo><IsoCode>ru</IsoCode><UserName>warga</UserName><OperatingSystem>Windows 10  (10.0.0) 64bit</OperatingSystem><OperatingSystemNumeric>1000</OperatingSystemNumeric><ProcessorType>AMD Ryzen 5 5500U with Radeon Graphics </ProcessorType><ProcessorSpeed>2096</ProcessorSpeed><ProcessorCount>12</ProcessorCount><ProcessorCores>6</ProcessorCores><PhysicalMemoryMB>23898</PhysicalMemoryMB><ComputerName>DESKTOP-4FE6CB5</ComputerName><ComputerModel>Aspire A715-42G (Acer)</ComputerModel><UnityVersion>2018.4.11f1</UnityVersion><SupportedLicenseVersion>6.x</SupportedLicenseVersion></SystemInfo><License id="Terms"><MachineID Value="JQSuZKugJCIF6EbKdGZZMrKv65Y=" /><MachineBindings><Binding Key="1" Value="37635-505-1090088-53332" /><Binding Key="2" Value="8E328_AF_6FB350_00_100B14_84_BE4E9D_63.2" /><Binding Key="4" Value="TkhRQkZFVTAwQTI0NzA2QTA0MzQwMA==" /><Binding Key="5" Value="0a:f9:d6:42:d7:29" /></MachineBindings><UnityVersion Value="2018.4.11f1" /></License></root>
+
+
+LICENSE SYSTEM [20261223 16:36:48] Received https://activation.unity3d.com/license.fcgi?CMD=9&TX=0f94d25ef6df7274991e86ae3417e5bc&RX=GEN-2cd21e8c-f5ac-4bc6-a2a2-35d1a9eba2f3
+
+LICENSE SYSTEM [20261223 16:36:48] Headers:
+    HTTP/1.1 200 OK
+    Vary: Accept-Encoding
+    sc-token-expires-in: 7103
+    Cache-Control: no-cache, no-store, must-revalidate
+    Pragma: no-cache
+    Expires: 0
+    sc-request-id: e0ddfb95-90a0-4582-b103-85dde9e646df
+    Content-Type: text/xml
+    Content-Length: 2540
+    
+
+LookupAccountName() failed. Error 1332
+
+LICENSE SYSTEM [20261223 16:36:48] Couldn't set permissions of the license file (Win32_AddFileAccessRights).
+
+
+LICENSE SYSTEM [20261223 16:36:48] License activated successfully with user: wargameschannel1997@gmail.com 
+
+
+LICENSE SYSTEM [20261223 16:36:48] Next license update check is after 2026-12-24T14:36:47
+
+C:/Penthouse
+Using Asset Import Pipeline V1.
+Initiating legacy licensing module
+Rebuilding Library because the asset database could not be found!
+Loading GUID <-> Path mappings...0.000198 seconds
+Loading Asset Database...0.000032 seconds
+AssetDatabase consistency checks...0.000249 seconds
+Refreshing native plugins compatible for Editor in 0.01 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+[Package Manager] Done resolving packages in 1.14s seconds
+[Package Manager] Registering 7 packages:
+[Package Manager]  * Package :  com.unity.modules.assetbundle@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.assetbundle)
+[Package Manager]  * Package :  com.unity.modules.imageconversion@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imageconversion)
+[Package Manager]  * Package :  com.unity.modules.imgui@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imgui)
+[Package Manager]  * Package :  com.unity.modules.jsonserialize@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.jsonserialize)
+[Package Manager]  * Package :  com.unity.modules.physics@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics)
+[Package Manager]  * Package :  com.unity.modules.ui@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ui)
+[Package Manager]  * Package :  com.unity.modules.uielements@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.uielements)
+[Package Manager] Done registering packages in 0.10s seconds
+IsTimeToCheckForNewEditor: Update time 0 current 1798036782
+Initialize engine version: 2018.4.11f1 (7098af2f11ea)
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f9d)
+    Vendor:   
+    VRAM:     3935 MB
+    Driver:   32.0.16.1742
+[EnlightenBakeManager] m_Clear = false;
+Shader 'Standard (Specular setup)': fallback shader 'VertexLit' not found
+Shader 'Standard': fallback shader 'VertexLit' not found
+Shader 'Autodesk Interactive': fallback shader 'VertexLit' not found
+Shader 'Nature/Tree Creator Bark': dependency 'OptimizedShader' shader 'Hidden/Nature/Tree Creator Bark Optimized' not found
+Shader 'Nature/Tree Creator Leaves': dependency 'OptimizedShader' shader 'Hidden/Nature/Tree Creator Leaves Optimized' not found
+Shader 'Nature/Tree Creator Leaves Fast': dependency 'OptimizedShader' shader 'Hidden/Nature/Tree Creator Leaves Fast Optimized' not found
+Shader 'UI/Unlit/Transparent': fallback shader 'UI/Default' not found
+WARNING: Shader Unsupported: 'UI/Unlit/Transparent' - Setting to default shader.
+Shader 'UI/Unlit/Text': fallback shader 'UI/Default Font' not found
+WARNING: Shader Unsupported: 'UI/Unlit/Text' - Setting to default shader.
+WARNING: Shader Unsupported: 'AR/TangoARRender' - Pass '' has no vertex shader
+WARNING: Shader Unsupported: 'AR/TangoARRender' - Setting to default shader.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Pass 'Flip_RGBARect_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Setting to default shader.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Pass 'RGBAExternal_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Setting to default shader.
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56176
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 0.01 ms, found 0 plugins.
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering precompiled unity dll's ...
+Register platform support module: C:\Program Files\Unity\Editor\Data\PlaybackEngines\windowsstandalonesupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.350069 seconds.
+Registering platform support modules:
+Registered platform support modules in: 0,0966506s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.01 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  8.842 seconds
+Registering precompiled user dll's ...
+Registered in 0.002495 seconds.
+Platform modules already initialized, skipping
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,079958s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.02 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.999 seconds
+Platform modules already initialized, skipping
+Validating Project structure ... 0.000599 seconds.
+Shader import version has changed; will reimport all shaders...
+Upgrading shader files ...0.000941 seconds.
+Refresh: detecting if any assets need to be imported or removed ...
+
+Hashing assets (10 files)... 0.101 seconds
+  file read: 0.036 seconds (56.739 MB)
+  wait for write: 0.020 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.033 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.066 seconds
+----- Compute hash(es) for 10 asset(s).
+
+
+Hashing assets (7 files)... 0.002 seconds
+  file read: 0.000 seconds (0.004 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.002 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets - GUID: 00000000000000001000000000000000...
+ done. [Time: 67.963200 ms] 
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 122.5 MB.
+System memory in use after: 30.0 MB.
+
+Unloading 161 unused Assets to reduce memory usage. Loaded Objects now: 403.
+Total: 26.512200 ms (FindLiveObjects: 0.303000 ms CreateObjectMapping: 0.017200 ms MarkObjects: 2.316000 ms  DeleteObjects: 23.870100 ms)
+
+Updating Library/BuildPlayer.prefs - GUID: 00000000000000005000000000000000...
+ done. [Time: 161.872700 ms] 
+Updating Assets/Penthouse - GUID: 241d2306a3902294eb6b4b26a0642ca3...
+ done. [Time: 70.700700 ms] 
+Updating Packages/com.unity.modules.uielements - GUID: 2808ba6bccb2478ec9c7209d8bf1f3cc...
+ done. [Time: 38.206300 ms] 
+Updating Packages/com.unity.modules.ui - GUID: 39728903e57c60021f80449a8bbc0096...
+ done. [Time: 35.505800 ms] 
+Updating Packages/com.unity.modules.imageconversion - GUID: 850c54ee0b9e1aa740b1c67792eb1f26...
+ done. [Time: 37.933400 ms] 
+Updating Packages/com.unity.modules.assetbundle - GUID: b219c86ce508e478367c0a46e1aa9fe4...
+ done. [Time: 17.822300 ms] 
+Updating Packages/com.unity.modules.imgui - GUID: c060426bfd6e82575228df6656368eaa...
+ done. [Time: 15.384200 ms] 
+Updating Packages/com.unity.modules.physics - GUID: d6db7caf2e852b75ebb9c6098418179c...
+ done. [Time: 16.973800 ms] 
+Updating Packages/com.unity.modules.jsonserialize - GUID: fc3a810351931f5e6183e16b9beb5563...
+ done. [Time: 17.414100 ms] 
+Updating Assets/Penthouse/Editor - GUID: 9562c8b16ba2c1545ad5f0a2f89c7464...
+ done. [Time: 19.651400 ms] 
+Updating Assets/Penthouse/Source - GUID: ab0a3998172413044b96c74009e694a7...
+ done. [Time: 33.455900 ms] 
+Updating Assets/Penthouse/Source/textures - GUID: 243e073e57d70654bbba1d704761fc2a...
+ done. [Time: 27.835300 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll - GUID: 3a84de5cd0624681b6b6dcd8921d912a...
+ done. [Time: 346.339100 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/portable/nunit.framework.dll - GUID: 405b9b51bb344a128608d968297df79c...
+ done. [Time: 190.460200 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/Editor/UnityEditor.TestRunner.dll - GUID: 4113173d5e95493ab8765d7b08371de4...
+ done. [Time: 161.331400 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Editor/UnityEditor.GoogleAudioSpatializer.dll - GUID: 4a3ecb1425d14502837abea459cf2b70...
+ done. [Time: 100.524200 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll - GUID: 4b3fa4bde7f1451a8218c03ee6a8ded8...
+ done. [Time: 60.474400 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/Editor/UnityEditor.VR.dll - GUID: 4ba2329b63d54f0187bcaa12486b1b0f...
+ done. [Time: 41.838100 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll - GUID: 53ebcfaa2e1e4e2dbc85882cd5a73fa1...
+ done. [Time: 85.643400 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Editor/UnityEditor.Networking.dll - GUID: 5f32cd94baa94578a686d4b9d6b660f7...
+ done. [Time: 99.671600 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Runtime/UnityEngine.Timeline.dll - GUID: 6a10b2909283487f913b00d94cd3faf5...
+ done. [Time: 91.293700 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Editor/UnityEditor.Timeline.dll - GUID: 7668179ede524d6396c8b7d84461ea29...
+ done. [Time: 127.573600 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Editor/UnityEditor.UI.dll - GUID: 80a3616ca19596e4da0f10f14d241e9f...
+ done. [Time: 143.454800 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/RuntimeEditor/UnityEngine.Timeline.dll - GUID: 844f815391db42d49455cbf1a7bfc434...
+ done. [Time: 99.545700 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll - GUID: 870353891bb340e2b2a9c8707e7419ba...
+ done. [Time: 93.586200 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Editor/UnityEditor.SpatialTracking.dll - GUID: b5da970776034f77a070d99423d68791...
+ done. [Time: 100.829000 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Standalone/UnityEngine.Networking.dll - GUID: dc443db3e92b4983b9738c1131f555cb...
+ done. [Time: 96.446600 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Runtime/UnityEngine.GoogleAudioSpatializer.dll - GUID: e4f4cf1b9b434137a499903a7a1d651a...
+ done. [Time: 79.130300 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/RuntimeEditor/UnityEngine.GoogleAudioSpatializer.dll - GUID: ead147da21254ff9a0a936bdd75e1680...
+ done. [Time: 82.856600 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Runtime/UnityEngine.SpatialTracking.dll - GUID: ed7343f30e3843b3afda8f8b02669cea...
+ done. [Time: 84.069200 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll - GUID: f5f67c52d1564df4a8936ccd202a3bd8...
+ done. [Time: 113.884700 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Standalone/UnityEngine.UI.dll - GUID: f70555f144d8491a825f0804e09c671c...
+ done. [Time: 122.599600 ms] 
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,055532s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.29 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.158 seconds
+Platform modules already initialized, skipping
+Script Compilation Pipeline Post Process Assets time: 1.247738s
+Assembly Updater Post Process Assets time: 0.001072s
+Updating Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs - GUID: 1065efdbce0ef164cbaf8e9f0d62d80e...
+----- Compute hash for Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs.
+ done. [Time: 152.764600 ms] 
+- Starting compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+- Finished compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+Reloading assemblies after script compilation.
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,0489865s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.17 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.105 seconds
+Platform modules already initialized, skipping
+Script Compilation Pipeline Post Process Assets time: 6.419413s
+Assembly Updater Post Process Assets time: 0.000132s
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 36.9 MB.
+System memory in use after: 36.9 MB.
+
+Unloading 54 unused Assets to reduce memory usage. Loaded Objects now: 646.
+Total: 2.159500 ms (FindLiveObjects: 0.213400 ms CreateObjectMapping: 0.009300 ms MarkObjects: 1.909800 ms  DeleteObjects: 0.025600 ms)
+
+Refreshing native plugins compatible for Editor in 6.75 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Refresh: detecting if any assets need to be imported or removed ...
+
+Hashing assets (17 files)... 0.066 seconds
+  file read: 0.026 seconds (56.743 MB)
+  wait for write: 0.025 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.063 seconds
+----- Compute hash(es) for 17 asset(s).
+
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_albedo.png - GUID: 0502ad992fdf9a9448cc8c6d18619550...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_albedo.png.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+ done. [Time: 345.194700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_metallicsmoothness.png - GUID: 056069398b4cd42479bc4679742d6534...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_metallicsmoothness.png.
+ done. [Time: 32.164700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_normal.png - GUID: 0a9c2d25b81302047b28220f2fc7fb7b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_normal.png.
+ done. [Time: 31.828700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Blossom_albedo.png - GUID: 0da22211dc1d52849a9ba12a148f54fd...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_albedo.png.
+ done. [Time: 91.240100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_albedo.png - GUID: 117db035ac956094990f6d2076d6c027...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_albedo.png.
+ done. [Time: 193.402200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_albedo.png - GUID: 1f11d4821b71c504f81a2a42412fb578...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_albedo.png.
+ done. [Time: 126.245500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Books_normal.png - GUID: 2976520f65e66b6499807c24a2479fe5...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_normal.png.
+ done. [Time: 39.788400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_normal.png - GUID: 2ab083aad2b885b408a24037189fbd81...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_normal.png.
+ done. [Time: 36.335300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_albedo.png - GUID: 2b5da5e52dfad004cb019cff52e0ffdf...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_albedo.png.
+ done. [Time: 42.797500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_albedo.png - GUID: 363a6026547491644a87a08103a58e13...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_albedo.png.
+ done. [Time: 39.833700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Mullion_albedo.png - GUID: 3878a1f8c3469d04c8c2a77738fb5983...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_albedo.png.
+ done. [Time: 43.767300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_albedo.png - GUID: 3a66fb3090a11134a953b9669e36b502...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_albedo.png.
+ done. [Time: 40.887900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Blossom_metallicsmoothness.png - GUID: 3e80a7128334de646aa93b0455ad54ed...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_metallicsmoothness.png.
+ done. [Time: 38.258500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Mullion_metallicsmoothness.png - GUID: 40b1006e35a7ad24eb18152993558763...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_metallicsmoothness.png.
+ done. [Time: 35.688900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_City_emission.png - GUID: 40da0c4dc11ac274caabca5ab1afa0e5...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_emission.png.
+ done. [Time: 588.931300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_metallicsmoothness.png - GUID: 430813129f54b1d4b98c0c9c67877636...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_metallicsmoothness.png.
+ done. [Time: 34.615600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_normal.png - GUID: 4381e318507c36f409f74f516ba8913a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_normal.png.
+ done. [Time: 33.987800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_City_albedo.png - GUID: 45f5214078f2b0c4c9cbd933065e3760...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_albedo.png.
+ done. [Time: 95.957900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Mullion_normal.png - GUID: 465e62247fc58614c8a71e721b671f10...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_normal.png.
+ done. [Time: 36.764800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_metallicsmoothness.png - GUID: 4f20be8d2d3d6394aa7b2c08c5b6ec1d...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_metallicsmoothness.png.
+ done. [Time: 34.289500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_City_normal.png - GUID: 5050975f4c0379241abeaffface73615...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_normal.png.
+ done. [Time: 38.089900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_metallicsmoothness.png - GUID: 545180d3d5a205e4196ba010f146e01b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_metallicsmoothness.png.
+ done. [Time: 34.956100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png - GUID: 59b630a0fbdf0a14e82418a1dc55de29...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png.
+ done. [Time: 251.038200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_albedo.png - GUID: 5be3cf39512bd424d97d12db680aa958...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_albedo.png.
+ done. [Time: 116.378400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_albedo.png - GUID: 5d721e0ea0aa1c74ab0dedca45911650...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_albedo.png.
+ done. [Time: 357.348500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Bark_normal.png - GUID: 64ac2978b393d994e9355a2c7b519ddd...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_normal.png.
+ done. [Time: 89.240500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_metallicsmoothness.png - GUID: 6619742adb27a5741adf748e94bc871a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_metallicsmoothness.png.
+ done. [Time: 41.569900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_metallicsmoothness.png - GUID: 69a941949713bd04eb12519875229198...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_metallicsmoothness.png.
+ done. [Time: 79.544500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_normal.png - GUID: 6f7c66a976a3c2949bd7568ecaffa9fb...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_normal.png.
+ done. [Time: 34.495200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_albedo.png - GUID: 6fc5cf31a17a45942bd616c49da1ec3a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_albedo.png.
+ done. [Time: 55.459500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_City_metallicsmoothness.png - GUID: 708923e0924a47a4187332238a7abbb4...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_metallicsmoothness.png.
+ done. [Time: 34.385700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_normal.png - GUID: 7203cf03a173d4749bcdf35ffa425e6f...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_normal.png.
+ done. [Time: 35.677500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png - GUID: 76dee5e8c602ddf40aab3ce5664b69f8...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png.
+ done. [Time: 36.089600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Brass_normal.png - GUID: 7bf3cb9659582044bae27f85ce1f14e3...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_normal.png.
+ done. [Time: 36.864500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Bark_albedo.png - GUID: 7cff1a8344214314f85602e03b29eb98...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_albedo.png.
+ done. [Time: 67.265100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_normal.png - GUID: 8093ed20889e40642bd0f911360c6caa...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_normal.png.
+ done. [Time: 254.887600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_albedo.png - GUID: 89c4d347c0414e5428be3462d68a83f1...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_albedo.png.
+ done. [Time: 121.231300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_metallicsmoothness.png - GUID: 8b0c6dbbf7169da4e8d0a85f155f7607...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_metallicsmoothness.png.
+ done. [Time: 33.718300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Brass_metallicsmoothness.png - GUID: 9f36f074a0be8c34dafbad91c1a62141...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_metallicsmoothness.png.
+ done. [Time: 34.223400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Books_metallicsmoothness.png - GUID: a119dbab125b52548b3c66b91f43d016...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_metallicsmoothness.png.
+ done. [Time: 36.022700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_emission.png - GUID: a691d4a4d7693374ea6cc00588fede51...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_emission.png.
+ done. [Time: 35.716000 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_metallicsmoothness.png - GUID: ab163a56e36cebb4199495e8bbba5dce...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_metallicsmoothness.png.
+ done. [Time: 35.960100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_emission.png - GUID: adc3e6d264134944dbe211ef677bfce2...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_emission.png.
+ done. [Time: 42.717700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_metallicsmoothness.png - GUID: b00beef20d61cfe42b0ef91ac3231da6...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_metallicsmoothness.png.
+ done. [Time: 36.762900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_metallicsmoothness.png - GUID: b0b9ba595db62c5498cdd80335b6fbe3...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_metallicsmoothness.png.
+ done. [Time: 37.776500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_albedo.png - GUID: b686ca1572cba36498d2f6cbac4fd367...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_albedo.png.
+ done. [Time: 126.452400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Rug_normal.png - GUID: b7d68ff9448c2eb499e6000ac86f51a2...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_normal.png.
+ done. [Time: 272.998000 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_metallicsmoothness.png - GUID: b98599cfd55171a409d9f5463e755580...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_metallicsmoothness.png.
+ done. [Time: 34.917000 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_albedo.png - GUID: ba8328e4186d7c14da85ab2cf69f4354...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_albedo.png.
+ done. [Time: 42.384100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_normal.png - GUID: bb4f50cb921c800418e152d3ad94bc1e...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_normal.png.
+ done. [Time: 225.362200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Books_albedo.png - GUID: c4c69613aa363c74dbf7d5735cb0f8cf...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_albedo.png.
+ done. [Time: 42.781700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_metallicsmoothness.png - GUID: c8bdbff331f92cb4cbfedb41ae98459d...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_metallicsmoothness.png.
+ done. [Time: 224.157800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Rug_albedo.png - GUID: d41e4f879a3256d4594b26a401e804cb...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_albedo.png.
+ done. [Time: 206.516100 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Art_albedo.png - GUID: d49ce8092cf2f3b4fbe42b09bf8a2826...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Art_albedo.png.
+ done. [Time: 766.856400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_normal.png - GUID: d5df129b73edfee4bbb0f444616730f4...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_normal.png.
+ done. [Time: 251.260600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Rug_metallicsmoothness.png - GUID: dd8cccc2499f2a44abd84efc7d54aa33...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_metallicsmoothness.png.
+ done. [Time: 38.092800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Brass_albedo.png - GUID: ddf155a4d8cfffb41affd830be7d3209...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_albedo.png.
+ done. [Time: 46.512000 ms] 
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_normal.png - GUID: eb3756217aa5b954da4cbe2983b3506b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_normal.png.
+ done. [Time: 35.239000 ms] 
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png - GUID: f810c3e75ac03a84788dd739d461fae1...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png.
+ done. [Time: 319.798800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Bark_metallicsmoothness.png - GUID: f8b0f300b9fced94f8c7b4c9f358aa46...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_metallicsmoothness.png.
+ done. [Time: 33.533300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Blossom_normal.png - GUID: f9a71b3138f47be4e9a06df94c88c583...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_normal.png.
+ done. [Time: 35.346100 ms] 
+Updating Assets/Penthouse/Source/penthouse.fbx - GUID: 21e0c124a1a93804296d025ef4cbf547...
+----- Compute hash for Assets/Penthouse/Source/penthouse.fbx.
+ done. [Time: 1867.342300 ms] 
+Updating ProjectSettings/InputManager.asset - GUID: 00000000000000002000000000000000...
+ done. [Time: 13.061800 ms] 
+Updating ProjectSettings/TagManager.asset - GUID: 00000000000000003000000000000000...
+ done. [Time: 10.662000 ms] 
+Updating ProjectSettings/ProjectSettings.asset - GUID: 00000000000000004000000000000000...
+ done. [Time: 19.036400 ms] 
+Updating ProjectSettings/NavMeshAreas.asset - GUID: 00000000000000004100000000000000...
+ done. [Time: 11.191200 ms] 
+Updating ProjectSettings/Physics2DSettings.asset - GUID: 00000000000000005100000000000000...
+ done. [Time: 11.196800 ms] 
+Updating ProjectSettings/AudioManager.asset - GUID: 00000000000000006000000000000000...
+ done. [Time: 65.147800 ms] 
+Updating ProjectSettings/GraphicsSettings.asset - GUID: 00000000000000006100000000000000...
+ done. [Time: 10.789100 ms] 
+Updating ProjectSettings/TimeManager.asset - GUID: 00000000000000007000000000000000...
+ done. [Time: 11.726000 ms] 
+Updating ProjectSettings/ClusterInputManager.asset - GUID: 00000000000000007100000000000000...
+ done. [Time: 11.250400 ms] 
+Updating ProjectSettings/DynamicsManager.asset - GUID: 00000000000000008000000000000000...
+ done. [Time: 12.743700 ms] 
+Updating ProjectSettings/QualitySettings.asset - GUID: 00000000000000009000000000000000...
+ done. [Time: 10.749500 ms] 
+Updating ProjectSettings/UnityConnectSettings.asset - GUID: 0000000000000000a100000000000000...
+ done. [Time: 11.828700 ms] 
+Updating ProjectSettings/EditorBuildSettings.asset - GUID: 0000000000000000b000000000000000...
+ done. [Time: 9.853800 ms] 
+Updating ProjectSettings/PresetManager.asset - GUID: 0000000000000000b100000000000000...
+ done. [Time: 9.832800 ms] 
+Updating ProjectSettings/EditorSettings.asset - GUID: 0000000000000000c000000000000000...
+ done. [Time: 11.465700 ms] 
+Updating ProjectSettings/VFXManager.asset - GUID: 0000000000000000c100000000000000...
+ done. [Time: 10.889000 ms] 
+Updating Packages/com.unity.modules.physics/package.json - GUID: 1a4266815e998967becf686f9c71f0a6...
+ done. [Time: 13.445000 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Linux64/libaudiopluginresonanceaudio.so - GUID: 1b355da31ea043feba0c03e35dd4bc62...
+ done. [Time: 24.165200 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Android/gvr.aar - GUID: 38c8faf1788024c02930a0c68a6e0edc...
+ done. [Time: 22.749300 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/android_arm64/libaudiopluginresonanceaudio.so - GUID: 3bb0254b9671413d9d08a855c5090237...
+ done. [Time: 24.539400 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Win/audiopluginresonanceaudio.dll - GUID: 3e9a2175e0404f7ea30b2b694850bae0...
+ done. [Time: 25.152200 ms] 
+Updating Packages/com.unity.modules.jsonserialize/package.json - GUID: 40bf3cec17fa0b49fe04443c8332d638...
+ done. [Time: 14.926500 ms] 
+Updating Packages/com.unity.modules.imgui/package.json - GUID: 42fe78c8fe682715a2cb531422e6ccb3...
+ done. [Time: 15.005900 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/iOS/libaudiopluginresonanceaudio.a - GUID: 46098a81a64a45c5b756320e10a22f13...
+ done. [Time: 26.344900 ms] 
+Updating Packages/com.unity.modules.uielements/package.json - GUID: 4f0f9b9f3ed97ad2b9ba8f1a8e4666c2...
+ done. [Time: 16.120700 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Win64/audiopluginresonanceaudio.dll - GUID: 6e2d432c5ea14e75aa3a79f90f704442...
+ done. [Time: 24.558400 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/OSXIntel64/audiopluginresonanceaudio.bundle - GUID: 6fe576b47d8b47688ec5d02bccd15cf9...
+ done. [Time: 24.756500 ms] 
+Updating Assets/Penthouse/Source/mod_settings.json - GUID: 7e7e28b13b725364c998036855db3a34...
+----- Compute hash for Assets/Penthouse/Source/mod_settings.json.
+ done. [Time: 32.610500 ms] 
+Updating Packages/com.unity.modules.imageconversion/package.json - GUID: 953fab16d15d5885b3600fcd6388b2ad...
+ done. [Time: 14.747500 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Android/libprotobuf-java-nano.jar - GUID: b2b693dffac3a4433b3114fea0b7fd4e...
+ done. [Time: 23.652000 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/android_arm/libaudiopluginresonanceaudio.so - GUID: b95ab00277ee47c687d710a3bb623d0a...
+ done. [Time: 25.735400 ms] 
+Updating Packages/com.unity.modules.ui/package.json - GUID: bfd567a3d1631a761bca9e99fa53d86d...
+ done. [Time: 13.849600 ms] 
+Updating Assets/Penthouse/Source/materials_unity.json - GUID: c60c586916935604288c5afcd43676a1...
+----- Compute hash for Assets/Penthouse/Source/materials_unity.json.
+ done. [Time: 28.661000 ms] 
+Updating Assets/Penthouse/Source/README.txt - GUID: d0ea6e520837b4944bbbbac553d10dc6...
+----- Compute hash for Assets/Penthouse/Source/README.txt.
+ done. [Time: 38.088600 ms] 
+Updating C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/VR/Android/unitygvr.aar - GUID: e1007cd261c84053beb0c3537782908d...
+ done. [Time: 28.184300 ms] 
+Updating Packages/com.unity.modules.assetbundle/package.json - GUID: e1ef8466c8fd01a549f10baa4d51fa17...
+ done. [Time: 14.747400 ms] 
+Updating Assets/Penthouse/Source/lights_unity.json - GUID: f72a09f4dd3f69843bc3d0bb20a274e3...
+----- Compute hash for Assets/Penthouse/Source/lights_unity.json.
+ done. [Time: 33.784900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.002450s
+Assembly Updater Post Process Assets time: 0.006052s
+Unloading 138 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 57.5 MB.
+System memory in use after: 57.5 MB.
+
+Unloading 254 unused Assets to reduce memory usage. Loaded Objects now: 694.
+Total: 3.257700 ms (FindLiveObjects: 0.291700 ms CreateObjectMapping: 0.016000 ms MarkObjects: 2.778900 ms  DeleteObjects: 0.167400 ms)
+
+Refreshing native plugins compatible for Editor in 14.36 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 2.06 ms.
+Script Compilation Pipeline Post Process Assets time: 0.000065s
+Assembly Updater Post Process Assets time: 0.001395s
+Updating ProjectSettings/InputManager.asset - GUID: 00000000000000002000000000000000...
+ done. [Time: 4.331200 ms] 
+Updating ProjectSettings/TagManager.asset - GUID: 00000000000000003000000000000000...
+ done. [Time: 3.168900 ms] 
+Updating ProjectSettings/ProjectSettings.asset - GUID: 00000000000000004000000000000000...
+ done. [Time: 5.677900 ms] 
+Updating ProjectSettings/NavMeshAreas.asset - GUID: 00000000000000004100000000000000...
+ done. [Time: 4.541800 ms] 
+Updating ProjectSettings/Physics2DSettings.asset - GUID: 00000000000000005100000000000000...
+ done. [Time: 5.842400 ms] 
+Updating ProjectSettings/AudioManager.asset - GUID: 00000000000000006000000000000000...
+ done. [Time: 3.494400 ms] 
+Updating ProjectSettings/GraphicsSettings.asset - GUID: 00000000000000006100000000000000...
+ done. [Time: 5.680600 ms] 
+Updating ProjectSettings/TimeManager.asset - GUID: 00000000000000007000000000000000...
+ done. [Time: 4.049900 ms] 
+Updating ProjectSettings/ClusterInputManager.asset - GUID: 00000000000000007100000000000000...
+ done. [Time: 3.781500 ms] 
+Updating ProjectSettings/DynamicsManager.asset - GUID: 00000000000000008000000000000000...
+ done. [Time: 10.890800 ms] 
+Updating ProjectSettings/QualitySettings.asset - GUID: 00000000000000009000000000000000...
+ done. [Time: 4.753300 ms] 
+Updating ProjectSettings/UnityConnectSettings.asset - GUID: 0000000000000000a100000000000000...
+ done. [Time: 3.536200 ms] 
+Updating ProjectSettings/EditorBuildSettings.asset - GUID: 0000000000000000b000000000000000...
+ done. [Time: 5.389200 ms] 
+Updating ProjectSettings/PresetManager.asset - GUID: 0000000000000000b100000000000000...
+ done. [Time: 3.866000 ms] 
+Updating ProjectSettings/EditorSettings.asset - GUID: 0000000000000000c000000000000000...
+ done. [Time: 3.592500 ms] 
+Updating ProjectSettings/VFXManager.asset - GUID: 0000000000000000c100000000000000...
+ done. [Time: 5.368500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000036s
+Assembly Updater Post Process Assets time: 0.001112s
+Unloading 62 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 54.9 MB.
+System memory in use after: 54.9 MB.
+
+Unloading 46 unused Assets to reduce memory usage. Loaded Objects now: 694.
+Total: 3.645700 ms (FindLiveObjects: 0.613000 ms CreateObjectMapping: 0.029500 ms MarkObjects: 2.969000 ms  DeleteObjects: 0.032500 ms)
+
+Refreshing native plugins compatible for Editor in 15.01 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Refresh Completed time: 9.864617s
+	Asset Scan time: 0.001995s
+	Asset Hashing: 0.066116s [56.7 MB, 858.225342 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 9.356858s (count: 115)
+	Post Process Assets (Non Scripting) time: 0.060169s
+	Dependent Assets to Import Queue time: 0.000141s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.41 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Refresh Completed time: 0.007442s
+	Asset Scan time: 0.001551s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Determining assets that need to be reimported for target platform ... 0.044063 seconds.
+
+Hashing assets (61 files)... 0.046 seconds
+  file read: 0.017 seconds (35.976 MB)
+  wait for write: 0.011 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.043 seconds
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.23 ms.
+Warming cache for 133 main assets: 0.000253 seconds elapsed
+Initializing Unity extensions:
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Runtime/UnityEngine.Timeline.dll'  GUID: 6a10b2909283487f913b00d94cd3faf5
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/portable/nunit.framework.dll'  GUID: 405b9b51bb344a128608d968297df79c
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Standalone/UnityEngine.UI.dll'  GUID: f70555f144d8491a825f0804e09c671c
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll'  GUID: f5f67c52d1564df4a8936ccd202a3bd8
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/RuntimeEditor/UnityEngine.Timeline.dll'  GUID: 844f815391db42d49455cbf1a7bfc434
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Standalone/UnityEngine.Networking.dll'  GUID: dc443db3e92b4983b9738c1131f555cb
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Runtime/UnityEngine.SpatialTracking.dll'  GUID: ed7343f30e3843b3afda8f8b02669cea
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Editor/UnityEditor.GoogleAudioSpatializer.dll'  GUID: 4a3ecb1425d14502837abea459cf2b70
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Editor/UnityEditor.Networking.dll'  GUID: 5f32cd94baa94578a686d4b9d6b660f7
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Editor/UnityEditor.SpatialTracking.dll'  GUID: b5da970776034f77a070d99423d68791
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll'  GUID: 870353891bb340e2b2a9c8707e7419ba
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll'  GUID: 53ebcfaa2e1e4e2dbc85882cd5a73fa1
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/RuntimeEditor/UnityEngine.GoogleAudioSpatializer.dll'  GUID: ead147da21254ff9a0a936bdd75e1680
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Runtime/UnityEngine.GoogleAudioSpatializer.dll'  GUID: e4f4cf1b9b434137a499903a7a1d651a
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/Editor/UnityEditor.VR.dll'  GUID: 4ba2329b63d54f0187bcaa12486b1b0f
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll'  GUID: 3a84de5cd0624681b6b6dcd8921d912a
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Editor/UnityEditor.UI.dll'  GUID: 80a3616ca19596e4da0f10f14d241e9f
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/Editor/UnityEditor.TestRunner.dll'  GUID: 4113173d5e95493ab8765d7b08371de4
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll'  GUID: 4b3fa4bde7f1451a8218c03ee6a8ded8
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Editor/UnityEditor.Timeline.dll'  GUID: 7668179ede524d6396c8b7d84461ea29
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+Unloading 72 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 55.4 MB.
+System memory in use after: 55.5 MB.
+
+Unloading 47 unused Assets to reduce memory usage. Loaded Objects now: 715.
+Total: 2.948500 ms (FindLiveObjects: 0.288100 ms CreateObjectMapping: 0.014000 ms MarkObjects: 2.591400 ms  DeleteObjects: 0.053200 ms)
+
+Refreshing native plugins compatible for Editor in 0.25 ms, found 1 plugins.
+<RI> Initialized touch support.
+<RI> Initialized touch support.
+<RI> Initialized touch support.
+<RI> Initialized touch support.
+<RI> Initialized touch support.
+<RI> Initialized touch support.
+<RI> Initializing input.
+<RI> Input initialized.
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+<RI> Initialized touch support.
+Reloading assemblies due to reload request.
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,0451878s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+Mono: successfully reloaded assembly
+Refreshing native plugins compatible for Editor in 0.58 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.38 ms.
+- Completed reload, in  1.229 seconds
+Platform modules already initialized, skipping
+
+LICENSE SYSTEM [20261223 16:40:20] Next license update check is after 2026-12-24T14:36:47
+
+
+LICENSE SYSTEM [20261223 16:40:20] Next license update check is after 2026-12-24T14:36:47
+
+EditorUpdateCheck: Failed The requested URL returned error: 410 Gone
+Created GICache directory at C:/Users/warga/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.094s, timestamps: [483.831 - 483.925]
+Issue TrimJob to reduce GI Cache size to maximum 10GB at: 'C:/Users/warga/AppData/LocalLow/Unity/Caches/GiCache'
+[00:00:04] Enlighten: Precompute started.
+[PathTracer] Issuing atlassing job. Atlas hash: bc06a9703e5ae257241f86e6e5e9cb62, width: 1024, height: 1024
+TrimDiskCacheJob: Current cache size 0mb
+[00:00:04] Enlighten: Finished 1 Layout Systems job (0.00s execute, 0.00s integrate, 0.06s wallclock)
+[PathTracer] Integrated atlassing. Atlas hash: bc06a9703e5ae257241f86e6e5e9cb62 -> Atlas count: 0 -> Instance count: 0 -> Estimated texel count: 0.000M.
+[00:00:04] Enlighten: Finished 1 Tetrahedralize Probes job (0.00s execute, 0.00s integrate, 0.06s wallclock)
+[00:00:04] Enlighten: Precompute took 0.118848 seconds.
+Enlighten scene contents:   0 geometries.   0 instances.   0 systems.   0 probe groups.   0 cube maps. Scene is up-to-date.
+[00:00:04] Enlighten: Bake started.
+[PathTracer][LP] Issuing deduplication and tetrahedralization job. Combined: 80257199cfa681a16be5e09b3c2208f4, tetrahedralized probes: 00000000000000000000000000000000, non-tetrahedralized probes: 00000000000000000000000000000000, dependencies: 00000000000000000000000000000000
+Setting up 6 worker threads for Enlighten.
+  Thread -> id: 5314 -> priority: 1 
+  Thread -> id: 21e4 -> priority: 1 
+  Thread -> id: 48c8 -> priority: 1 
+  Thread -> id: 62e0 -> priority: 1 
+  Thread -> id: 5efc -> priority: 1 
+  Thread -> id: 64b4 -> priority: 1 
+[PathTracer][LP] Integrating deduplicated and tetrahedralized probes for hash 80257199cfa681a16be5e09b3c2208f4.
+[00:00:04] Enlighten: Finished 1 Bake Runtime job (0.14s execute, 0.00s integrate, 0.18s wallclock)
+[00:00:04] Enlighten: Bake took 0.183722 seconds.
+[PathTracer] Common reset.
+[PathTracer] Lightmap reset.
+[PathTracer][LP] Light probes reset.
+[PathTracer][CB] Custom bakes reset.
+[PathTracer] building lightmap data asset.
+[PathTracer] m_Clear = false;
+gi::BakeBackendSwitch: Clear() active clients.
+[EnlightenBakeManager] m_Clear = false;
+[PathTracer] building lightmap data asset.
+[PathTracer] m_Clear = false;
+gi::BakeBackendSwitch: switching bake backend from 3 to 1.
+[00:00:04] Enlighten: Bake started.
+[00:00:04] Enlighten: Finished 1 Bake Runtime job (0.08s execute, 0.00s integrate, 0.12s wallclock)
+[00:00:04] Enlighten: Bake took 0.123788 seconds.
+[PathTracer] Updated environment lighting, hash 238056bc2dbe96e92f8f625853f91449.
+[PathTracer] Common reset.
+[PathTracer] Lightmap reset.
+[PathTracer][LP] Light probes reset.
+[PathTracer] building lightmap data asset.
+[00:00:05] Enlighten: Reflection Probes started.
+[00:00:05] Enlighten: Finished 1 Bake Ambient Probe job (0.00s execute, 0.00s integrate, 0.06s wallclock)
+Starting cubemap convolution for '' (size 128)
+...took 0.071 seconds
+[00:00:06] Enlighten: Finished 1 Reflection System job (0.23s execute, 0.00s integrate, 0.56s wallclock)
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.28 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Refreshing native plugins compatible for Editor in 0.32 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+
+Refresh Completed time: 0.012889s
+	Asset Scan time: 0.002119s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.31 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.28 ms.
+Refreshing native plugins compatible for Editor in 0.28 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+
+Refresh Completed time: 0.015450s
+	Asset Scan time: 0.001857s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.25 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+Refreshing native plugins compatible for Editor in 0.30 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+
+Refresh Completed time: 0.016744s
+	Asset Scan time: 0.002694s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.30 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.39 ms.
+Refreshing native plugins compatible for Editor in 0.29 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.23 ms.
+
+Refresh Completed time: 0.012751s
+	Asset Scan time: 0.002366s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+
+Hashing assets (19 files)... 0.018 seconds
+  file read: 0.005 seconds (13.590 MB)
+  wait for write: 0.004 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.002 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.016 seconds
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_normal.png - GUID: 0a9c2d25b81302047b28220f2fc7fb7b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_normal.png.
+ done. [Time: 120.207200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Books_normal.png - GUID: 2976520f65e66b6499807c24a2479fe5...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_normal.png.
+ done. [Time: 31.320500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_normal.png - GUID: 2ab083aad2b885b408a24037189fbd81...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_normal.png.
+ done. [Time: 30.086600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_normal.png - GUID: 4381e318507c36f409f74f516ba8913a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_normal.png.
+ done. [Time: 29.489300 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Mullion_normal.png - GUID: 465e62247fc58614c8a71e721b671f10...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_normal.png.
+ done. [Time: 29.436600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_City_normal.png - GUID: 5050975f4c0379241abeaffface73615...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_normal.png.
+ done. [Time: 29.942800 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png - GUID: 59b630a0fbdf0a14e82418a1dc55de29...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png.
+ done. [Time: 189.024200 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Bark_normal.png - GUID: 64ac2978b393d994e9355a2c7b519ddd...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_normal.png.
+ done. [Time: 71.290700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_normal.png - GUID: 6f7c66a976a3c2949bd7568ecaffa9fb...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_normal.png.
+ done. [Time: 122.296700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_normal.png - GUID: 7203cf03a173d4749bcdf35ffa425e6f...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_normal.png.
+ done. [Time: 33.604600 ms] 
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png - GUID: 76dee5e8c602ddf40aab3ce5664b69f8...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png.
+ done. [Time: 33.532700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Brass_normal.png - GUID: 7bf3cb9659582044bae27f85ce1f14e3...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_normal.png.
+ done. [Time: 32.725900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_normal.png - GUID: 8093ed20889e40642bd0f911360c6caa...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_normal.png.
+ done. [Time: 203.896700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Rug_normal.png - GUID: b7d68ff9448c2eb499e6000ac86f51a2...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_normal.png.
+ done. [Time: 183.035400 ms] 
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_normal.png - GUID: bb4f50cb921c800418e152d3ad94bc1e...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_normal.png.
+ done. [Time: 190.010900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_normal.png - GUID: d5df129b73edfee4bbb0f444616730f4...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_normal.png.
+ done. [Time: 197.567900 ms] 
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_normal.png - GUID: eb3756217aa5b954da4cbe2983b3506b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_normal.png.
+ done. [Time: 31.155700 ms] 
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png - GUID: f810c3e75ac03a84788dd739d461fae1...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png.
+ done. [Time: 260.288500 ms] 
+Updating Assets/Penthouse/Source/textures/PH_Blossom_normal.png - GUID: f9a71b3138f47be4e9a06df94c88c583...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_normal.png.
+ done. [Time: 31.348500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000218s
+Assembly Updater Post Process Assets time: 0.001196s
+Unloading 22 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.4 MB.
+System memory in use after: 56.4 MB.
+
+Unloading 48 unused Assets to reduce memory usage. Loaded Objects now: 1025.
+Total: 6.070700 ms (FindLiveObjects: 0.451900 ms CreateObjectMapping: 0.012600 ms MarkObjects: 5.516300 ms  DeleteObjects: 0.086300 ms)
+
+Refreshing native plugins compatible for Editor in 0.32 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.22 ms.
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.40 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.31 ms.
+Refreshing native plugins compatible for Editor in 0.29 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.23 ms.
+
+Refresh Completed time: 0.013445s
+	Asset Scan time: 0.001462s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Refreshing native plugins compatible for Editor in 0.43 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.34 ms.
+
+Refresh Completed time: 0.011781s
+	Asset Scan time: 0.002424s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.29 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.25 ms.
+Refreshing native plugins compatible for Editor in 0.31 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+
+Refresh Completed time: 0.010565s
+	Asset Scan time: 0.001551s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: T (84) to any virtual key
+GetVirtualKey: Could not map char: A (65) to any virtual key
+GetVirtualKey: Could not map char: B (66) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+[Performance] WebView.DoCefMessages                   :    11109 samples, Peak.  79.8 s (9302.7x), Avg.  8.58 ms, Total. 95.28 s (14.5%)
+[Performance] WebView.CheckCurlRequests               :     3171 samples, Peak.  4.32 ms (838.4x), Avg.  5.16 us, Total. 16.35 ms (0.0%)
+[Performance] License.Tick                            :    14076 samples, Peak.   111 ms (5792.0x), Avg.  19.1 us, Total. 268.7 ms (0.0%)
+[Performance] UnityConnect.Tick                       :     7533 samples, Peak.   297 ms (5919.2x), Avg.  50.2 us, Total. 377.9 ms (0.1%)
+[Performance] PackageManager::RunRequestSynchronously :       18 samples, Peak.  59.2 ms (5.0x), Avg.  11.9 ms, Total. 213.7 ms (0.0%)
+[Performance] SceneHierarchyWindow.OnGUI              :       64 samples, Peak.  21.9 ms (19.2x), Avg.  1.14 ms, Total. 72.94 ms (0.0%)
+[Performance] SceneView.OnGUI                         :     1000 samples, Peak.   114 ms (163.4x), Avg.   698 us, Total. 697.9 ms (0.1%)
+[Performance] ProjectBrowser.OnGUI                    :      110 samples, Peak.  73.4 ms (27.1x), Avg.  2.71 ms, Total. 298.1 ms (0.0%)
+[Performance] InspectorWindow.OnGUI                   :       16 samples, Peak.  97.1 ms (10.7x), Avg.  9.03 ms, Total. 144.5 ms (0.0%)
+[Performance] ApplicationTickTimer                    :     4965 samples, Peak.  1.68 s (1430.6x), Avg.  1.18 ms, Total. 5.844 s (0.9%)
+[Performance] VCProvider                              :     4965 samples, Peak.   109 us (36.6x), Avg.  2.97 us, Total. 14.74 ms (0.0%)
+[Performance] MonoCompiler.Tick                       :      794 samples, Peak.  1.25 s (787.0x), Avg.  1.59 ms, Total. 1.262 s (0.2%)
+[Performance] Internal_SwitchSkin                     :     4965 samples, Peak.   600 ns (12.1x), Avg.  49.8 ns, Total. 247.2 us (0.0%)
+[Performance] Collab.Tick                             :     1983 samples, Peak.   492 us (129.8x), Avg.  3.79 us, Total. 7.512 ms (0.0%)
+[Performance] WebView.Tick                            :     2967 samples, Peak.  24.3 ms (110.0x), Avg.   221 us, Total. 654.3 ms (0.1%)
+[Performance] CurlRequest.Tick                        :     1552 samples, Peak.  17.9 ms (1316.4x), Avg.  13.6 us, Total. 21.05 ms (0.0%)
+[Performance] SceneBackgroundTask.Tick                :      890 samples, Peak.  3.10 us (6.5x), Avg.   475 ns, Total. 422.6 us (0.0%)
+[Performance] Scheduler.Tick                          :     4796 samples, Peak.  1.55 ms (49.9x), Avg.  31.0 us, Total. 148.9 ms (0.0%)
+[Performance] RepaintAllProfilerWindows               :      127 samples, Peak.  1.91 ms (113.4x), Avg.  16.8 us, Total. 2.135 ms (0.0%)
+[Performance] PlayerUpdates.Tick                      :     1983 samples, Peak.   431 us (10.9x), Avg.  39.7 us, Total. 78.64 ms (0.0%)
+[Performance] GlobalCallbacks                         :     4965 samples, Peak.  22.0 ms (179.5x), Avg.   123 us, Total. 609.0 ms (0.1%)
+[Performance] EditorAnalytics.Tick                    :      567 samples, Peak.  49.1 us (11.6x), Avg.  4.25 us, Total. 2.407 ms (0.0%)
+[Performance] GI.Tick                                 :     1000 samples, Peak.  8.35 ms (19.9x), Avg.   420 us, Total. 420.1 ms (0.1%)
+[Performance] Video.Update                            :     4965 samples, Peak.  33.6 us (24.7x), Avg.  1.36 us, Total. 6.745 ms (0.0%)
+[Performance] UnitySynchronization.ExecuteTasks       :     1983 samples, Peak.  1.18 ms (144.3x), Avg.  8.18 us, Total. 16.22 ms (0.0%)
+[Performance] PreloadManager                          :     4965 samples, Peak.  1.28 ms (81.1x), Avg.  15.8 us, Total. 78.52 ms (0.0%)
+[Performance] SceneTracker                            :     4965 samples, Peak.  12.7 ms (58.3x), Avg.   218 us, Total. 1.084 s (0.2%)
+[Performance] ConsoleLog.Tick                         :      793 samples, Peak.   250 us (35.5x), Avg.  7.03 us, Total. 5.577 ms (0.0%)
+[Performance] HierarchyWindow.Tick                    :      397 samples, Peak.  4.51 ms (383.5x), Avg.  11.8 us, Total. 4.673 ms (0.0%)
+[Performance] Inspector.Tick                          :      397 samples, Peak.  2.08 ms (5.7x), Avg.   362 us, Total. 143.6 ms (0.0%)
+[Performance] Tooltip.Tick                            :     1000 samples, Peak.  6.98 ms (162.4x), Avg.  43.0 us, Total. 42.98 ms (0.0%)
+[Performance] RequestRepaintForPanels                 :     3976 samples, Peak.   648 us (163.4x), Avg.  3.96 us, Total. 15.76 ms (0.0%)
+[Performance] UpdateSceneIfNeeded                     :     3976 samples, Peak.   154 ms (619.0x), Avg.   249 us, Total. 989.2 ms (0.2%)
+[Performance] UpdateVideoTextures                     :     3976 samples, Peak.  45.6 us (68.3x), Avg.   667 ns, Total. 2.653 ms (0.0%)
+[Performance] PackageImporter.Tick                    :      793 samples, Peak.  3.30 us (3.8x), Avg.   868 ns, Total. 688.0 us (0.0%)
+[Performance] InspectorBackground.Tick                :      888 samples, Peak.  22.5 us (32.9x), Avg.   685 ns, Total. 608.2 us (0.0%)
+[Performance] ChangeLayoutIfNeeded                    :     4965 samples, Peak.  44.7 us (132.5x), Avg.   337 ns, Total. 1.675 ms (0.0%)
+[Performance] AsyncReadManager.ForceCloseFiles        :      161 samples, Peak.   170 us (33.6x), Avg.  5.06 us, Total. 814.3 us (0.0%)
+[Performance] InactiveGI.Tick                         :      330 samples, Peak.   925 us (2.3x), Avg.   397 us, Total. 130.9 ms (0.0%)
+[Performance] RepaintAll                              :      989 samples, Peak.  7.94 ms (229.3x), Avg.  34.6 us, Total. 34.23 ms (0.0%)
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.29 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.20 ms.
+Refreshing native plugins compatible for Editor in 0.35 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.29 ms.
+
+Refresh Completed time: 0.011115s
+	Asset Scan time: 0.001647s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.27 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.20 ms.
+Refreshing native plugins compatible for Editor in 0.37 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+
+Refresh Completed time: 0.010384s
+	Asset Scan time: 0.001444s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+[Package Manager] Server::Kill -- Server was shutdown
+Cleanup mono
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1798036995039,"processId":26176,"allocatedMemory":6021227,"memoryLabels":[{"Default":28},{"NewDelete":5787373},{"Thread":8},{"Manager":960},{"VertexData":912},{"Texture":112},{"TextureCache":-112},{"GfxDevice":8160},{"Physics":849},{"Serialization":40},{"Terrain":112},{"String":40181},{"DynamicArray":16804},{"HashMap":3419},{"Curl":680},{"PoolAlloc":8},{"Sprites":8},{"GI":480},{"VR":2299},{"Image":32800},{"EditorGui":280},{"EditorUtility":1132},{"AssetImporter":32},{"RestService":256},{"EditorGi":1152},{"ProgressiveLightmapper":92420},{"License":8},{"UnityConnect":20224},{"Collab":696},{"Upm":9906}]}

@@ -1,0 +1,1494 @@
+Initiating legacy licensing module
+
+LICENSE SYSTEM [20261223 17:43:40] Next license update check is after 2026-12-24T14:36:47
+
+Built from '2018.4/staging' branch; Version is '2018.4.11f1 (7098af2f11ea) revision 7379119'; Using compiler version '191326128'
+OS: 'Windows 10  (10.0.0) 64bit' Language: 'ru' Physical Memory: 23898 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Package Manager] Server::Start -- Port 50945 was selected
+
+ COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+C:\Penthouse
+-executeMethod
+Lightbound.PenthouseMod.PenthouseZipmodBuilder.BuildBatch
+-logFile
+C:\Penthouse\unity-batch-city-double-sided.log
+Successfully changed project path to: C:\Penthouse
+C:/Penthouse
+Using Asset Import Pipeline V1.
+Initiating legacy licensing module
+Loading GUID <-> Path mappings...0.000104 seconds
+Loading Asset Database...0.005912 seconds
+Build target: OSXUniversal found and added!
+Build target: WindowsStoreApps found and added!
+Build target: Win64 found and added!
+Build target: Win found and added!
+Build target: LinuxUniversal found and added!
+Build target: Linux64 found and added!
+Build target: Linux found and added!
+Build target: iOS found and added!
+Build target: tvOS found and added!
+Build target: PS4 found and added!
+Build target: XboxOne found and added!
+Build target: Android found and added!
+Build target: WebGL found and added!
+Build target: Switch found and added!
+Build target: Lumin found and added!
+Build target: PSM found and added!
+Build target: PSP2 found and added!
+Build target: WiiU found and added!
+Build target: Web found and added!
+Build target: WebStreamed found and added!
+Build target: OSXIntel found and added!
+Build target: OSXIntel64 found and added!
+Build target: BlackBerry found and added!
+Build target: PS3 found and added!
+Build target: N3DS found and added!
+Build target: WP8 found and added!
+Build target: SamsungTV found and added!
+Build target: Tizen found and added!
+AssetDatabase consistency checks...0.013968 seconds
+Refreshing native plugins compatible for Editor in 8.20 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+DisplayProgressbar: Unity Package Manager
+[Package Manager] Done resolving packages in 0.14s seconds
+[Package Manager] Registering 7 packages:
+[Package Manager]  * Package :  com.unity.modules.assetbundle@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.assetbundle)
+[Package Manager]  * Package :  com.unity.modules.imageconversion@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imageconversion)
+[Package Manager]  * Package :  com.unity.modules.imgui@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.imgui)
+[Package Manager]  * Package :  com.unity.modules.jsonserialize@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.jsonserialize)
+[Package Manager]  * Package :  com.unity.modules.physics@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.physics)
+[Package Manager]  * Package :  com.unity.modules.ui@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.ui)
+[Package Manager]  * Package :  com.unity.modules.uielements@1.0.0
+    (location: C:\Program Files\Unity\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.modules.uielements)
+[Package Manager] Done registering packages in 0.00s seconds
+Initialize engine version: 2018.4.11f1 (7098af2f11ea)
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f9d)
+    Vendor:   
+    VRAM:     3935 MB
+    Driver:   32.0.16.1742
+[EnlightenBakeManager] m_Clear = false;
+WARNING: Shader Unsupported: 'AR/TangoARRender' - Pass '' has no vertex shader
+WARNING: Shader Unsupported: 'AR/TangoARRender' - Setting to default shader.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Pass 'Flip_RGBARect_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Setting to default shader.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Pass 'RGBAExternal_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Setting to default shader.
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'C:/Program Files/Unity/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56016
+Begin MonoManager ReloadAssembly
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering precompiled unity dll's ...
+Register platform support module: C:\Program Files\Unity\Editor\Data\PlaybackEngines\windowsstandalonesupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001238 seconds.
+Registering platform support modules:
+Registered platform support modules in: 0,0785782s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 2.13 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  1.020 seconds
+Registering precompiled user dll's ...
+Registered in 0.003013 seconds.
+Platform modules already initialized, skipping
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,0412392s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.27 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.799 seconds
+Platform modules already initialized, skipping
+- Starting compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+- Finished compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+Reloading assemblies after script compilation.
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,0401775s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.851 seconds
+Platform modules already initialized, skipping
+Validating Project structure ... 0.000841 seconds.
+Refresh: detecting if any assets need to be imported or removed ...
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.032 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+----- Compute hash(es) for 1 asset(s).
+
+Updating Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs - GUID: 1065efdbce0ef164cbaf8e9f0d62d80e...
+ done. [Time: 78.444200 ms] 
+Unloading 59 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 119.8 MB.
+System memory in use after: 27.5 MB.
+
+Unloading 191 unused Assets to reduce memory usage. Loaded Objects now: 637.
+Total: 18.391800 ms (FindLiveObjects: 0.256500 ms CreateObjectMapping: 0.011700 ms MarkObjects: 1.962500 ms  DeleteObjects: 16.159400 ms)
+
+- Starting compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+- Finished compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+Reloading assemblies after script compilation.
+Begin MonoManager ReloadAssembly
+Initializing Unity.PackageManager (PackageManager) v2018.4.11 for Unity v2018.4.11f1
+Registering platform support modules:
+Registered platform support modules in: 0,042371s.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 4.51 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.13 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.859 seconds
+Platform modules already initialized, skipping
+Script Compilation Pipeline Post Process Assets time: 1.285966s
+Assembly Updater Post Process Assets time: 0.000147s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.20 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.13 ms.
+Refreshing native plugins compatible for Editor in 0.18 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Refresh Completed time: 0.005771s
+	Asset Scan time: 0.001611s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Warming cache for 159 main assets: 0.000447 seconds elapsed
+Initializing Unity extensions:
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Runtime/UnityEngine.Timeline.dll'  GUID: 6a10b2909283487f913b00d94cd3faf5
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/portable/nunit.framework.dll'  GUID: 405b9b51bb344a128608d968297df79c
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Standalone/UnityEngine.UI.dll'  GUID: f70555f144d8491a825f0804e09c671c
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll'  GUID: f5f67c52d1564df4a8936ccd202a3bd8
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/RuntimeEditor/UnityEngine.Timeline.dll'  GUID: 844f815391db42d49455cbf1a7bfc434
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Standalone/UnityEngine.Networking.dll'  GUID: dc443db3e92b4983b9738c1131f555cb
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Runtime/UnityEngine.SpatialTracking.dll'  GUID: ed7343f30e3843b3afda8f8b02669cea
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Editor/UnityEditor.GoogleAudioSpatializer.dll'  GUID: 4a3ecb1425d14502837abea459cf2b70
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/Editor/UnityEditor.Networking.dll'  GUID: 5f32cd94baa94578a686d4b9d6b660f7
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/Editor/UnityEditor.SpatialTracking.dll'  GUID: b5da970776034f77a070d99423d68791
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll'  GUID: 870353891bb340e2b2a9c8707e7419ba
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll'  GUID: 53ebcfaa2e1e4e2dbc85882cd5a73fa1
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/RuntimeEditor/UnityEngine.GoogleAudioSpatializer.dll'  GUID: ead147da21254ff9a0a936bdd75e1680
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/Runtime/UnityEngine.GoogleAudioSpatializer.dll'  GUID: e4f4cf1b9b434137a499903a7a1d651a
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnityVR/Editor/UnityEditor.VR.dll'  GUID: 4ba2329b63d54f0187bcaa12486b1b0f
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll'  GUID: 3a84de5cd0624681b6b6dcd8921d912a
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/GUISystem/Editor/UnityEditor.UI.dll'  GUID: 80a3616ca19596e4da0f10f14d241e9f
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/Editor/UnityEditor.TestRunner.dll'  GUID: 4113173d5e95493ab8765d7b08371de4
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll'  GUID: 4b3fa4bde7f1451a8218c03ee6a8ded8
+ 'C:/Program Files/Unity/Editor/Data/UnityExtensions/Unity/Timeline/Editor/UnityEditor.Timeline.dll'  GUID: 7668179ede524d6396c8b7d84461ea29
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+Unloading 34 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 29.4 MB.
+System memory in use after: 29.3 MB.
+
+Unloading 6 unused Assets to reduce memory usage. Loaded Objects now: 668.
+Total: 2.913300 ms (FindLiveObjects: 0.480200 ms CreateObjectMapping: 0.012700 ms MarkObjects: 2.357600 ms  DeleteObjects: 0.060400 ms)
+
+Refreshing native plugins compatible for Editor in 0.28 ms, found 1 plugins.
+DisplayProgressbar: Penthouse zipmod
+
+Hashing assets (1 files)... 0.009 seconds
+  file read: 0.003 seconds (6.509 MB)
+  wait for write: 0.001 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.008 seconds
+Updating Assets/Penthouse/Source/textures/PH_Art_albedo.png - GUID: d49ce8092cf2f3b4fbe42b09bf8a2826...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Art_albedo.png.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+ done. [Time: 4144.261700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000456s
+Assembly Updater Post Process Assets time: 0.000130s
+Refreshing native plugins compatible for Editor in 0.33 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.22 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.266 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Bark_albedo.png - GUID: 7cff1a8344214314f85602e03b29eb98...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_albedo.png.
+ done. [Time: 269.675400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000092s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Bark_metallicsmoothness.png - GUID: f8b0f300b9fced94f8c7b4c9f358aa46...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_metallicsmoothness.png.
+ done. [Time: 33.491800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000032s
+Assembly Updater Post Process Assets time: 0.000102s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.626 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_Bark_normal.png - GUID: 64ac2978b393d994e9355a2c7b519ddd...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Bark_normal.png.
+ done. [Time: 371.659200 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000095s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.015 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Blossom_albedo.png - GUID: 0da22211dc1d52849a9ba12a148f54fd...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_albedo.png.
+ done. [Time: 92.988300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000027s
+Assembly Updater Post Process Assets time: 0.000111s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Blossom_metallicsmoothness.png - GUID: 3e80a7128334de646aa93b0455ad54ed...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_metallicsmoothness.png.
+ done. [Time: 33.914100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000035s
+Assembly Updater Post Process Assets time: 0.000204s
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Blossom_normal.png - GUID: f9a71b3138f47be4e9a06df94c88c583...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Blossom_normal.png.
+ done. [Time: 36.677500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000029s
+Assembly Updater Post Process Assets time: 0.000147s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.20 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.066 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Books_albedo.png - GUID: c4c69613aa363c74dbf7d5735cb0f8cf...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_albedo.png.
+ done. [Time: 90.169200 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000025s
+Assembly Updater Post Process Assets time: 0.000162s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Books_metallicsmoothness.png - GUID: a119dbab125b52548b3c66b91f43d016...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_metallicsmoothness.png.
+ done. [Time: 31.100500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000090s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Books_normal.png - GUID: 2976520f65e66b6499807c24a2479fe5...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Books_normal.png.
+ done. [Time: 31.513600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000088s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.059 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Brass_albedo.png - GUID: ddf155a4d8cfffb41affd830be7d3209...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_albedo.png.
+ done. [Time: 90.557700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000093s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Brass_metallicsmoothness.png - GUID: 9f36f074a0be8c34dafbad91c1a62141...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_metallicsmoothness.png.
+ done. [Time: 34.639800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000136s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Brass_normal.png - GUID: 7bf3cb9659582044bae27f85ce1f14e3...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Brass_normal.png.
+ done. [Time: 31.952600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000089s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.097 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_albedo.png - GUID: 6fc5cf31a17a45942bd616c49da1ec3a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_albedo.png.
+ done. [Time: 273.867800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000025s
+Assembly Updater Post Process Assets time: 0.000224s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.22 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_metallicsmoothness.png - GUID: 430813129f54b1d4b98c0c9c67877636...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_metallicsmoothness.png.
+ done. [Time: 32.768300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000094s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Ceiling_normal.png - GUID: 2ab083aad2b885b408a24037189fbd81...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Ceiling_normal.png.
+ done. [Time: 34.998300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000025s
+Assembly Updater Post Process Assets time: 0.000153s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.008 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_albedo.png - GUID: 3a66fb3090a11134a953b9669e36b502...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_albedo.png.
+ done. [Time: 86.223600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000085s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_metallicsmoothness.png - GUID: 4f20be8d2d3d6394aa7b2c08c5b6ec1d...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_metallicsmoothness.png.
+ done. [Time: 32.856700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000038s
+Assembly Updater Post Process Assets time: 0.000129s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png - GUID: 76dee5e8c602ddf40aab3ce5664b69f8...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png.
+ done. [Time: 32.175300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000024s
+Assembly Updater Post Process Assets time: 0.000230s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.355 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_City_albedo.png - GUID: 45f5214078f2b0c4c9cbd933065e3760...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_albedo.png.
+ done. [Time: 528.788900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000017s
+Assembly Updater Post Process Assets time: 0.000102s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.011 seconds
+  file read: 0.003 seconds (9.507 MB)
+  wait for write: 0.003 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.010 seconds
+Updating Assets/Penthouse/Source/textures/PH_City_emission.png - GUID: 40da0c4dc11ac274caabca5ab1afa0e5...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_emission.png.
+ done. [Time: 8720.867100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000053s
+Assembly Updater Post Process Assets time: 0.000109s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_City_metallicsmoothness.png - GUID: 708923e0924a47a4187332238a7abbb4...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_metallicsmoothness.png.
+ done. [Time: 21.814900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000123s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_City_normal.png - GUID: 5050975f4c0379241abeaffface73615...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_City_normal.png.
+ done. [Time: 21.838200 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000025s
+Assembly Updater Post Process Assets time: 0.000150s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_albedo.png - GUID: 0502ad992fdf9a9448cc8c6d18619550...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_albedo.png.
+ done. [Time: 29.004000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000026s
+Assembly Updater Post Process Assets time: 0.000166s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_emission.png - GUID: a691d4a4d7693374ea6cc00588fede51...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_emission.png.
+ done. [Time: 31.537800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000039s
+Assembly Updater Post Process Assets time: 0.000122s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_metallicsmoothness.png - GUID: 056069398b4cd42479bc4679742d6534...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_metallicsmoothness.png.
+ done. [Time: 21.167400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000018s
+Assembly Updater Post Process Assets time: 0.000093s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_CoveLight_normal.png - GUID: 6f7c66a976a3c2949bd7568ecaffa9fb...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_CoveLight_normal.png.
+ done. [Time: 21.625000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000089s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.759 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_albedo.png - GUID: 5d721e0ea0aa1c74ab0dedca45911650...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_albedo.png.
+ done. [Time: 4469.363100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000018s
+Assembly Updater Post Process Assets time: 0.000103s
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.23 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.022 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_metallicsmoothness.png - GUID: c8bdbff331f92cb4cbfedb41ae98459d...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_metallicsmoothness.png.
+ done. [Time: 6126.777100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000017s
+Assembly Updater Post Process Assets time: 0.000087s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.018 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png - GUID: f810c3e75ac03a84788dd739d461fae1...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png.
+ done. [Time: 6068.050300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000018s
+Assembly Updater Post Process Assets time: 0.000086s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_albedo.png - GUID: 363a6026547491644a87a08103a58e13...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_albedo.png.
+ done. [Time: 26.597400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000090s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_emission.png - GUID: adc3e6d264134944dbe211ef677bfce2...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_emission.png.
+ done. [Time: 30.331000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000090s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_metallicsmoothness.png - GUID: 545180d3d5a205e4196ba010f146e01b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_metallicsmoothness.png.
+ done. [Time: 20.725500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000019s
+Assembly Updater Post Process Assets time: 0.000087s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_LampGlow_normal.png - GUID: eb3756217aa5b954da4cbe2983b3506b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_LampGlow_normal.png.
+ done. [Time: 21.674800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000024s
+Assembly Updater Post Process Assets time: 0.000095s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.25 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.037 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_albedo.png - GUID: 2b5da5e52dfad004cb019cff52e0ffdf...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_albedo.png.
+ done. [Time: 99.575700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000084s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_metallicsmoothness.png - GUID: 8b0c6dbbf7169da4e8d0a85f155f7607...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_metallicsmoothness.png.
+ done. [Time: 33.108400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000044s
+Assembly Updater Post Process Assets time: 0.000181s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_MetalDark_normal.png - GUID: 4381e318507c36f409f74f516ba8913a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_MetalDark_normal.png.
+ done. [Time: 32.366900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000102s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.025 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Mullion_albedo.png - GUID: 3878a1f8c3469d04c8c2a77738fb5983...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_albedo.png.
+ done. [Time: 98.012900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000159s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Mullion_metallicsmoothness.png - GUID: 40b1006e35a7ad24eb18152993558763...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_metallicsmoothness.png.
+ done. [Time: 30.789300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000034s
+Assembly Updater Post Process Assets time: 0.000097s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Mullion_normal.png - GUID: 465e62247fc58614c8a71e721b671f10...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Mullion_normal.png.
+ done. [Time: 32.334100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000027s
+Assembly Updater Post Process Assets time: 0.000163s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.610 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_albedo.png - GUID: 89c4d347c0414e5428be3462d68a83f1...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_albedo.png.
+ done. [Time: 1144.045100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000086s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_metallicsmoothness.png - GUID: b00beef20d61cfe42b0ef91ac3231da6...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_metallicsmoothness.png.
+ done. [Time: 50.217400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000088s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.004 seconds
+  file read: 0.001 seconds (2.683 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.003 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowDark_normal.png - GUID: d5df129b73edfee4bbb0f444616730f4...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowDark_normal.png.
+ done. [Time: 1564.109300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000025s
+Assembly Updater Post Process Assets time: 0.000111s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (1.138 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_albedo.png - GUID: 117db035ac956094990f6d2076d6c027...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_albedo.png.
+ done. [Time: 1131.428500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000087s
+Refreshing native plugins compatible for Editor in 0.25 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.25 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_metallicsmoothness.png - GUID: b98599cfd55171a409d9f5463e755580...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_metallicsmoothness.png.
+ done. [Time: 52.963500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000030s
+Assembly Updater Post Process Assets time: 0.000112s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.004 seconds
+  file read: 0.001 seconds (2.681 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.004 seconds
+Updating Assets/Penthouse/Source/textures/PH_PillowLight_normal.png - GUID: 8093ed20889e40642bd0f911360c6caa...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_PillowLight_normal.png.
+ done. [Time: 1583.256100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000019s
+Assembly Updater Post Process Assets time: 0.000085s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.003 seconds
+  file read: 0.001 seconds (1.337 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.002 seconds
+Updating Assets/Penthouse/Source/textures/PH_Rug_albedo.png - GUID: d41e4f879a3256d4594b26a401e804cb...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_albedo.png.
+ done. [Time: 1168.199600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000130s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_Rug_metallicsmoothness.png - GUID: dd8cccc2499f2a44abd84efc7d54aa33...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_metallicsmoothness.png.
+ done. [Time: 34.195500 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000029s
+Assembly Updater Post Process Assets time: 0.000121s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.004 seconds
+  file read: 0.001 seconds (2.966 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.003 seconds
+Updating Assets/Penthouse/Source/textures/PH_Rug_normal.png - GUID: b7d68ff9448c2eb499e6000ac86f51a2...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_Rug_normal.png.
+ done. [Time: 1579.825100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000087s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.17 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.012 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_albedo.png - GUID: ba8328e4186d7c14da85ab2cf69f4354...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_albedo.png.
+ done. [Time: 96.659000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000094s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_metallicsmoothness.png - GUID: b0b9ba595db62c5498cdd80335b6fbe3...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_metallicsmoothness.png.
+ done. [Time: 33.557400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000028s
+Assembly Updater Post Process Assets time: 0.000094s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaBase_normal.png - GUID: 7203cf03a173d4749bcdf35ffa425e6f...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaBase_normal.png.
+ done. [Time: 31.143700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000120s
+Refreshing native plugins compatible for Editor in 0.25 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.16 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.630 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_albedo.png - GUID: b686ca1572cba36498d2f6cbac4fd367...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_albedo.png.
+ done. [Time: 1152.699000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000023s
+Assembly Updater Post Process Assets time: 0.000090s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_metallicsmoothness.png - GUID: ab163a56e36cebb4199495e8bbba5dce...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_metallicsmoothness.png.
+ done. [Time: 50.177000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000032s
+Assembly Updater Post Process Assets time: 0.000114s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.003 seconds
+  file read: 0.001 seconds (2.341 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.003 seconds
+Updating Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png - GUID: 59b630a0fbdf0a14e82418a1dc55de29...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png.
+ done. [Time: 1554.182900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000018s
+Assembly Updater Post Process Assets time: 0.000085s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.266 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_albedo.png - GUID: 5be3cf39512bd424d97d12db680aa958...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_albedo.png.
+ done. [Time: 1129.391800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000027s
+Assembly Updater Post Process Assets time: 0.000133s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.007 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_metallicsmoothness.png - GUID: 69a941949713bd04eb12519875229198...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_metallicsmoothness.png.
+ done. [Time: 1517.866200 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000090s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.14 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_TableMarble_normal.png - GUID: 0a9c2d25b81302047b28220f2fc7fb7b...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_TableMarble_normal.png.
+ done. [Time: 32.379100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000103s
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.18 ms.
+
+Hashing assets (1 files)... 0.002 seconds
+  file read: 0.000 seconds (0.619 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.001 seconds
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_albedo.png - GUID: 1f11d4821b71c504f81a2a42412fb578...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_albedo.png.
+ done. [Time: 1145.955700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000088s
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.002 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_metallicsmoothness.png - GUID: 6619742adb27a5741adf748e94bc871a...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_metallicsmoothness.png.
+ done. [Time: 127.496600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000021s
+Assembly Updater Post Process Assets time: 0.000087s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.15 ms.
+
+Hashing assets (1 files)... 0.003 seconds
+  file read: 0.001 seconds (2.251 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.002 seconds
+Updating Assets/Penthouse/Source/textures/PH_WallPanel_normal.png - GUID: bb4f50cb921c800418e152d3ad94bc1e...
+----- Compute hash for Assets/Penthouse/Source/textures/PH_WallPanel_normal.png.
+ done. [Time: 1573.179300 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000032s
+Assembly Updater Post Process Assets time: 0.000187s
+Refreshing native plugins compatible for Editor in 0.42 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.29 ms.
+
+Hashing assets (1 files)... 0.008 seconds
+  file read: 0.003 seconds (5.522 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.007 seconds
+Updating Assets/Penthouse/Source/penthouse.fbx - GUID: 21e0c124a1a93804296d025ef4cbf547...
+----- Compute hash for Assets/Penthouse/Source/penthouse.fbx.
+ done. [Time: 1319.847900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000035s
+Assembly Updater Post Process Assets time: 0.000084s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Script Compilation Pipeline Post Process Assets time: 0.000053s
+Assembly Updater Post Process Assets time: 0.001277s
+
+Hashing assets (20 files)... 0.004 seconds
+  file read: 0.001 seconds (0.046 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.003 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Generated/Materials/PH_SofaFabric.mat - GUID: 2aab078526e9e834686e35692515fe27...
+ done. [Time: 16.011800 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000020s
+Assembly Updater Post Process Assets time: 0.000087s
+Unloading 105 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 99.3 MB.
+System memory in use after: 85.5 MB.
+
+Unloading 272 unused Assets to reduce memory usage. Loaded Objects now: 731.
+Total: 5.582000 ms (FindLiveObjects: 0.358000 ms CreateObjectMapping: 0.021400 ms MarkObjects: 4.077800 ms  DeleteObjects: 1.123100 ms)
+
+Updating Assets/Penthouse/Generated/Materials/PH_CeramicBlack.mat - GUID: 2d5f2878fb152df49a91d397ced6b17f...
+ done. [Time: 19.017500 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Blossom.mat - GUID: 4780abdc76e0d19438bca3308017f3ca...
+ done. [Time: 16.305000 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Mullion.mat - GUID: 4edb23ddeea013f4a9c4b531bc7449f1...
+ done. [Time: 16.342600 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Books.mat - GUID: 58c15afa64ed97244aad4b0f65f4e5b9...
+ done. [Time: 16.674800 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_WallPanel.mat - GUID: 5b190a27590923e4e88a5e2944a04b4e...
+ done. [Time: 17.588800 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Bark.mat - GUID: 61379448cc4ddee4c84b4170ecb39ca2...
+ done. [Time: 21.393400 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_FloorMarble.mat - GUID: 660ba824074997c4fbb93b4de3b32d2f...
+ done. [Time: 25.620500 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_TableMarble.mat - GUID: 84ff442c50a02b148b4cd9061e0c062b...
+ done. [Time: 21.563700 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Ceiling.mat - GUID: 9688fb7491e0b6d4a9fd2b5c5546c0e5...
+ done. [Time: 16.455900 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_City.mat - GUID: 9a25816f1f0eae54fb4ea169ffbf7e86...
+ done. [Time: 26.023500 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Rug.mat - GUID: a1d1278e2fb6ab54182f0c9c1b87ea47...
+ done. [Time: 18.398700 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_MetalDark.mat - GUID: a4026e2352a31a2458e31ad1d108475f...
+ done. [Time: 16.013400 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_SofaBase.mat - GUID: b552f543d2845d5448da36131ef70ce9...
+ done. [Time: 14.888100 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_PillowDark.mat - GUID: b6d82ea18cdc3a245bbebad168af1549...
+ done. [Time: 16.561800 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_LampGlow.mat - GUID: b994c8fca23259542bc2188f60e32220...
+ done. [Time: 16.364100 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Art.mat - GUID: c00f1aade77e5e34085c89ebbae84f07...
+ done. [Time: 16.535900 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_Brass.mat - GUID: c61e0767b9bf17c44821e8b4e76c54f5...
+ done. [Time: 15.855900 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_PillowLight.mat - GUID: f492fa565d9498240bb7c7555f2e5ad5...
+ done. [Time: 17.471900 ms] 
+Updating Assets/Penthouse/Generated/Materials/PH_CoveLight.mat - GUID: fcd8fa39ef5b8124fa2889b2ea777f2a...
+ done. [Time: 15.358000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000036s
+Assembly Updater Post Process Assets time: 0.001211s
+Unloading 96 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 81.5 MB.
+System memory in use after: 81.6 MB.
+
+Unloading 113 unused Assets to reduce memory usage. Loaded Objects now: 731.
+Total: 5.215000 ms (FindLiveObjects: 0.383700 ms CreateObjectMapping: 0.016500 ms MarkObjects: 4.597600 ms  DeleteObjects: 0.215000 ms)
+
+Refreshing native plugins compatible for Editor in 0.60 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.37 ms.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 81.4 MB.
+System memory in use after: 81.4 MB.
+
+Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 725.
+Total: 5.021300 ms (FindLiveObjects: 0.342400 ms CreateObjectMapping: 0.018500 ms MarkObjects: 4.632400 ms  DeleteObjects: 0.026000 ms)
+
+Updating Assets/Penthouse/Generated/Meshes - GUID: 5d0f03745a31388439f82f766af6a14b...
+ done. [Time: 13.861000 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000029s
+Assembly Updater Post Process Assets time: 0.000156s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+Updating Assets/Penthouse/Generated/Meshes/City_Backdrop_DoubleSided.asset - GUID: 84d07dcc15e36454b86184b56f4e9a0c...
+----- Compute hash for Assets/Penthouse/Generated/Meshes/City_Backdrop_DoubleSided.asset.
+ done. [Time: 23.091600 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000024s
+Assembly Updater Post Process Assets time: 0.000172s
+Refreshing native plugins compatible for Editor in 0.27 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.24 ms.
+[Penthouse] City_Backdrop mesh set to double-sided geometry.
+UnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:MakeBackdropDoubleSided(GameObject) (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:477)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:BuildRoom(ModSettings, Dictionary`2) (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:404)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:Build() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:146)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:BuildBatch() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:119)
+ 
+(Filename: Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs Line: 477)
+
+[Penthouse] room bounds (1043,2, 900,0, 609,3) units = (115,9, 100,0, 67,7) m (scale 9)
+UnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:BuildRoom(ModSettings, Dictionary`2) (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:436)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:Build() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:146)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:BuildBatch() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:119)
+ 
+(Filename: Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs Line: 436)
+
+Updating Assets/Penthouse/Generated/penthouse_reflection.exr - GUID: b47c4b5960b909b458ab080ff163e678...
+Starting cubemap convolution for '' (size 256)
+...took 0.298 seconds
+ done. [Time: 721.560400 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000026s
+Assembly Updater Post Process Assets time: 0.000226s
+Refreshing native plugins compatible for Editor in 0.24 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.20 ms.
+
+Hashing assets (1 files)... 0.001 seconds
+  file read: 0.000 seconds (0.418 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.001 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Generated/penthouse_reflection.exr - GUID: b47c4b5960b909b458ab080ff163e678...
+Starting cubemap convolution for '' (size 256)
+...took 0.301 seconds
+ done. [Time: 712.935700 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000018s
+Assembly Updater Post Process Assets time: 0.000085s
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.26 ms.
+
+Hashing assets (1 files)... 0.007 seconds
+  file read: 0.000 seconds (0.033 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.007 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Generated/Prefabs/penthouse_room.prefab - GUID: bb761d9fa8b4ff34ab118523bee67204...
+ done. [Time: 74.363100 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000034s
+Assembly Updater Post Process Assets time: 0.000088s
+Refreshing native plugins compatible for Editor in 0.34 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.21 ms.
+
+Hashing assets (1 files)... 0.006 seconds
+  file read: 0.000 seconds (0.025 MB)
+  wait for write: 0.000 seconds (I/O thread blocked by consumer, aka CPU bound)
+  wait for read: 0.006 seconds (CPUT thread waiting for I/O thread, aka disk bound)
+  hash: 0.000 seconds
+Updating Assets/Penthouse/Generated/Prefabs/penthouse_lights.prefab - GUID: f00fbb11703614549b2f0ce92af193f2...
+ done. [Time: 18.406900 ms] 
+Script Compilation Pipeline Post Process Assets time: 0.000022s
+Assembly Updater Post Process Assets time: 0.000093s
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.22 ms.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Pass 'Flip_RGBARect_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeOSX' - Setting to default shader.
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Pass 'RGBAExternal_To_RGBA' has no vertex shader
+WARNING: Shader Unsupported: 'Hidden/VideoDecodeAndroid' - Setting to default shader.
+GetVirtualKey: Could not map char: z (122) to any virtual key
+GetVirtualKey: Could not map char: y (121) to any virtual key
+GetVirtualKey: Could not map char: x (120) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: v (118) to any virtual key
+GetVirtualKey: Could not map char: d (100) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: p (112) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+GetVirtualKey: Could not map char: r (114) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: f (102) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: a (97) to any virtual key
+GetVirtualKey: Could not map char: n (110) to any virtual key
+GetVirtualKey: Could not map char: o (111) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: s (115) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: b (98) to any virtual key
+GetVirtualKey: Could not map char: c (99) to any virtual key
+BuildPlayer: start building target 19
+DisplayProgressbar: Building AssetBundle
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+DisplayProgressbar: Building Asset Bundle
+
+***Player size statistics***
+Total compressed size 33.6 MB. Total uncompressed size 60.2 MB.
+Unloading 90 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 99.7 MB.
+System memory in use after: 99.3 MB.
+
+Unloading 199 unused Assets to reduce memory usage. Loaded Objects now: 947.
+Total: 4.625800 ms (FindLiveObjects: 0.471500 ms CreateObjectMapping: 0.017800 ms MarkObjects: 3.791500 ms  DeleteObjects: 0.343300 ms)
+
+- Starting compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+- Finished compile Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+DisplayProgressbar: Building AssetBundle
+DisplayProgressbar: Building Asset Bundle
+
+***Player size statistics***
+Total compressed size 1.5 KB. Total uncompressed size 4.2 KB.
+Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 96.3 MB.
+System memory in use after: 96.4 MB.
+
+Unloading 0 unused Assets to reduce memory usage. Loaded Objects now: 949.
+Total: 4.424000 ms (FindLiveObjects: 0.316600 ms CreateObjectMapping: 0.016400 ms MarkObjects: 4.083300 ms  DeleteObjects: 0.006200 ms)
+
+
+-------------------------------------------------------------------------------
+Bundle Name: penthouse.unity3d
+Compressed Size:33.6 mb
+Uncompressed usage by category (Percentages based on user generated assets only):
+Textures               50.4 mb	 83.7% 
+Meshes                 9.5 mb	 15.8% 
+Animations             0.0 kb	 0.0% 
+Sounds                 0.0 kb	 0.0% 
+Shaders                234.9 kb	 0.4% 
+Other Assets           29.3 kb	 0.0% 
+Levels                 0.0 kb	 0.0% 
+Scripts                0.0 kb	 0.0% 
+Included DLLs          0.0 kb	 0.0% 
+File headers           56.2 kb	 0.1% 
+Total User Assets      60.2 mb	 100.0% 
+Complete build size    60.2 mb
+Used Assets and files from the Resources folder, sorted by uncompressed size:
+ 10.7 mb	 17.7% Assets/Penthouse/Source/textures/PH_City_emission.png
+ 9.4 mb	 15.7% Assets/Penthouse/Source/penthouse.fbx
+ 5.3 mb	 8.9% Assets/Penthouse/Source/textures/PH_FloorMarble_metallicsmoothness.png
+ 5.3 mb	 8.9% Assets/Penthouse/Source/textures/PH_FloorMarble_normal.png
+ 5.3 mb	 8.9% Assets/Penthouse/Source/textures/PH_FloorMarble_albedo.png
+ 5.3 mb	 8.9% Assets/Penthouse/Source/textures/PH_Art_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_TableMarble_metallicsmoothness.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_TableMarble_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_PillowLight_normal.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_PillowLight_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_WallPanel_normal.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_WallPanel_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_SofaFabric_normal.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_SofaFabric_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_PillowDark_normal.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_PillowDark_albedo.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_Rug_normal.png
+ 1.3 mb	 2.2% Assets/Penthouse/Source/textures/PH_Rug_albedo.png
+ 512.4 kb	 0.8% Assets/Penthouse/Generated/penthouse_reflection.exr
+ 341.6 kb	 0.6% Assets/Penthouse/Source/textures/PH_Ceiling_albedo.png
+ 341.6 kb	 0.6% Assets/Penthouse/Source/textures/PH_Bark_normal.png
+ 341.6 kb	 0.6% Assets/Penthouse/Source/textures/PH_Bark_albedo.png
+ 234.9 kb	 0.4% Resources/unity_builtin_extra
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_WallPanel_metallicsmoothness.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_CeramicBlack_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_SofaBase_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_Mullion_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_MetalDark_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_Blossom_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_Brass_albedo.png
+ 85.6 kb	 0.1% Assets/Penthouse/Source/textures/PH_Books_albedo.png
+ 43.5 kb	 0.1% Assets/Penthouse/Generated/Meshes/City_Backdrop_DoubleSided.asset
+ 21.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_PillowLight_metallicsmoothness.png
+ 21.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_SofaFabric_metallicsmoothness.png
+ 21.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_PillowDark_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CeramicBlack_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_SofaBase_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Mullion_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_MetalDark_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Ceiling_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Blossom_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Rug_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Brass_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Books_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Bark_metallicsmoothness.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_TableMarble_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CoveLight_emission.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CeramicBlack_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_SofaBase_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Mullion_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_MetalDark_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_LampGlow_emission.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_LampGlow_albedo.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CoveLight_albedo.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Ceiling_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Blossom_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Brass_normal.png
+ 5.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_Books_normal.png
+ 4.6 kb	 0.0% Assets/Penthouse/Generated/Prefabs/penthouse_room.prefab
+ 4.1 kb	 0.0% Assets/Penthouse/Generated/Prefabs/penthouse_lights.prefab
+ 2.6 kb	 0.0% AssetBundle Object
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_LampGlow.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_CoveLight.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_City.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_TableMarble.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_SofaFabric.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_PillowLight.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_PillowDark.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_FloorMarble.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_CeramicBlack.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_WallPanel.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_SofaBase.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Mullion.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_MetalDark.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Ceiling.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Blossom.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Rug.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Brass.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Books.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Bark.mat
+ 0.9 kb	 0.0% Assets/Penthouse/Generated/Materials/PH_Art.mat
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_LampGlow_metallicsmoothness.png
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CoveLight_metallicsmoothness.png
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_City_metallicsmoothness.png
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_LampGlow_normal.png
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_CoveLight_normal.png
+ 0.6 kb	 0.0% Assets/Penthouse/Source/textures/PH_City_normal.png
+-------------------------------------------------------------------------------
+-------------------------------------------------------------------------------
+Bundle Name: bundles
+Compressed Size:1.5 kb
+Uncompressed usage by category (Percentages based on user generated assets only):
+Textures               0.0 kb	 0.0% 
+Meshes                 0.0 kb	 0.0% 
+Animations             0.0 kb	 0.0% 
+Sounds                 0.0 kb	 0.0% 
+Shaders                0.0 kb	 0.0% 
+Other Assets           0.2 kb	 4.8% 
+Levels                 0.0 kb	 0.0% 
+Scripts                0.0 kb	 0.0% 
+Included DLLs          0.0 kb	 0.0% 
+File headers           4.0 kb	 95.2% 
+Total User Assets      4.2 kb	 100.0% 
+Complete build size    4.2 kb
+Used Assets and files from the Resources folder, sorted by uncompressed size:
+ 0.1 kb	 2.4% Built-in AssetBundleManifest: AssetBundleManifest
+ 0.1 kb	 2.4% AssetBundle Object
+-------------------------------------------------------------------------------
+DisplayProgressbar: Penthouse zipmod
+[Penthouse] zipmod written: C:\Penthouse\Build/LIGHTBOUND_Penthouse.zipmod
+UnityEngine.DebugLogHandler:Internal_Log(LogType, String, Object)
+UnityEngine.DebugLogHandler:LogFormat(LogType, Object, String, Object[])
+UnityEngine.Logger:Log(LogType, Object)
+UnityEngine.Debug:Log(Object)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:Build() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:175)
+Lightbound.PenthouseMod.PenthouseZipmodBuilder:BuildBatch() (at Assets\Penthouse\Editor\PenthouseZipmodBuilder.cs:119)
+ 
+(Filename: Assets/Penthouse/Editor/PenthouseZipmodBuilder.cs Line: 175)
+
+Batchmode quit successfully invoked - shutting down!
+[Performance] CurlRequestCheck                        :        8 samples, Peak.  47.8 us (2.4x), Avg.  19.9 us, Total. 159.3 us (0.0%)
+[Performance] PackageManager::RunRequestSynchronously :        3 samples, Peak.  64.7 us (2.1x), Avg.  30.2 us, Total. 90.60 us (0.0%)
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.23 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.20 ms.
+Refreshing native plugins compatible for Editor in 0.26 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.22 ms.
+
+Refresh Completed time: 0.025427s
+	Asset Scan time: 0.001679s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+Refresh: detecting if any assets need to be imported or removed ...
+Refreshing native plugins compatible for Editor in 0.22 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+Refreshing native plugins compatible for Editor in 0.21 ms, found 1 plugins.
+Preloading 1 native plugins for Editor in 0.19 ms.
+
+Refresh Completed time: 0.007031s
+	Asset Scan time: 0.001688s
+	Asset Hashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Scripting) time: 0.000000s (count: 0)
+	Post Processs Assets (Scripting) time: 0.000000s
+	Asset Rehashing: 0.000000s [0 B, 0.000000 mb/s]
+	Asset Import (Non Scripting) time: 0.000000s (count: 0)
+	Post Process Assets (Non Scripting) time: 0.000000s
+	Dependent Assets to Import Queue time: 0.000000s
+
+[Package Manager] Server::Kill -- Server was shutdown
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

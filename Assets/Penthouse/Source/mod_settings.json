@@ -1,0 +1,18 @@
+{
+ "guid": "lightbound.penthouse",
+ "name": "LIGHTBOUND Penthouse",
+ "version": "1.0.0",
+ "author": "LIGHTBOUND",
+ "scale": 9.0,
+ "bigCategoryId": 7731,
+ "bigCategoryName": "LIGHTBOUND",
+ "midCategoryId": 1,
+ "midCategoryName": "Penthouse",
+ "roomItemName": "Penthouse - room",
+ "lightsItemName": "Penthouse - lamps",
+ "bundlePath": "studio/lightbound/penthouse.unity3d",
+ "outputFileName": "LIGHTBOUND_Penthouse",
+ "layer": 11,
+ "bakeReflectionProbe": true,
+ "maxTextureSize": 4096
+}

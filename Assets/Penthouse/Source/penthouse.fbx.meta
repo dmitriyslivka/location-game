@@ -1,0 +1,178 @@
+fileFormatVersion: 2
+guid: 21e0c124a1a93804296d025ef4cbf547
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Architecture
+    100002: Art
+    100004: City_Backdrop
+    100006: Decor
+    100008: Door
+    100010: Lamps
+    100012: Lights_Emissive
+    100014: Lounge
+    100016: Panels
+    100018: //RootNode
+    100020: Pillows
+    100022: Sakura
+    100024: Sofa
+    100026: Window
+    400000: Architecture
+    400002: Art
+    400004: City_Backdrop
+    400006: Decor
+    400008: Door
+    400010: Lamps
+    400012: Lights_Emissive
+    400014: Lounge
+    400016: Panels
+    400018: //RootNode
+    400020: Pillows
+    400022: Sakura
+    400024: Sofa
+    400026: Window
+    2100000: PH_FloorMarble
+    2100002: PH_Ceiling
+    2100004: PH_WallPanel
+    2100006: PH_SofaBase
+    2100008: PH_MetalDark
+    2100010: PH_Art
+    2100012: PH_City
+    2100014: PH_Books
+    2100016: PH_CeramicBlack
+    2100018: PH_Bark
+    2100020: PH_Mullion
+    2100022: PH_Brass
+    2100024: PH_LampGlow
+    2100026: PH_CoveLight
+    2100028: PH_Rug
+    2100030: PH_TableMarble
+    2100032: PH_PillowDark
+    2100034: PH_PillowLight
+    2100036: PH_Blossom
+    2100038: PH_SofaFabric
+    2300000: Architecture
+    2300002: Art
+    2300004: City_Backdrop
+    2300006: Decor
+    2300008: Door
+    2300010: Lamps
+    2300012: Lights_Emissive
+    2300014: Lounge
+    2300016: Panels
+    2300018: Pillows
+    2300020: Sakura
+    2300022: Sofa
+    2300024: Window
+    3300000: Architecture
+    3300002: Art
+    3300004: City_Backdrop
+    3300006: Decor
+    3300008: Door
+    3300010: Lamps
+    3300012: Lights_Emissive
+    3300014: Lounge
+    3300016: Panels
+    3300018: Pillows
+    3300020: Sakura
+    3300022: Sofa
+    3300024: Window
+    4300000: Architecture
+    4300002: Art
+    4300004: City_Backdrop
+    4300006: Decor
+    4300008: Door
+    4300010: Lamps
+    4300012: Lights_Emissive
+    4300014: Lounge
+    4300016: Panels
+    4300018: Pillows
+    4300020: Sakura
+    4300022: Sofa
+    4300024: Window
+  externalObjects: {}
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 9
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 0
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 1
+    hasPreviousCalculatedGlobalScale: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  importAnimation: 0
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
